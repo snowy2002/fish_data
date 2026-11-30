@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "continuous_integer_coverage": true,
+  "all_histograms_match": true,
+  "budget_boundary_certified": true,
+  "attaining_witness": {
+    "version": "eq9",
+    "m": 524181,
+    "D": 603,
+    "n": 604,
+    "C0": 70,
+    "epsilon": 0.0108946349975549,
+    "N": 604,
+    "mu": 516739.19618053566,
+    "tau": 2.6143442086294905e-25,
+    "B": 657.7506815514025,
+    "Q": 603,
+    "output": 603,
+    "gain": 0,
+    "p_cert_Q": 0.6673673469387755,
+    "p_cert_selector": 1.0,
+    "selector_output": 603,
+    "quantile_margin": 0.0193225325827737,
+    "seed": 20261130
+  }
+}

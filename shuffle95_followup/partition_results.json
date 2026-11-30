@@ -1,0 +1,10 @@
+{
+  "groups": 14,
+  "new_partitions": 1400,
+  "n_blocks": 341,
+  "majority": 171,
+  "lowest_block_certificate": 326,
+  "partitions_with_strict_gain": 0,
+  "universally_excluded_strict_gain_groups": 13,
+  "universally_excluded_plus5_groups": 14
+}

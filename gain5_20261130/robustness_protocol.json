@@ -1,0 +1,12 @@
+{
+  "new_permutations": 100,
+  "primary_params": {
+    "n": 104,
+    "C0": 72
+  },
+  "fish_only_params": {
+    "n": 103,
+    "C0": 72
+  },
+  "note": "Fixed selected parameters; order sensitivity, not independent ecological samples or coverage probability."
+}

@@ -1,0 +1,20 @@
+{
+  "target": "final output >= observed D + 5",
+  "selection": "Scan all natural groups with D>=20 and admissible n=D+5; rank by full-file corrected statistic at n=D+5; screen is a heuristic, not a certificate for quantile",
+  "maximum_ranked_groups": 300,
+  "permutations_per_group": 5,
+  "C0_grid": [
+    70,
+    71,
+    72,
+    74,
+    76,
+    80,
+    85,
+    90,
+    100,
+    120,
+    200
+  ],
+  "scope": "Exploratory targeted selection. No post-selection confidence guarantee. Complete group counts retained."
+}

@@ -1,0 +1,15 @@
+{
+  "populations": 50,
+  "total_records": 9836879,
+  "full_orderings": 150,
+  "search_evaluations": 36399,
+  "positive_groups": 15,
+  "eligible_groups": 44,
+  "positive_evaluations": 1745,
+  "max_gain": 1,
+  "certified_winners": 29,
+  "new_order_evaluations": 870,
+  "new_distinct_orders": 450,
+  "precision_bits": 256,
+  "all_search_grid_entries_present": true
+}

@@ -1,0 +1,1294 @@
+Fixed-sample support lower bounds and confidence
+1
+Deterministic support-size lower bounds
+with explicit confidence
+L0 = 1, m =
+&
+C0n
+ε(1 + log n)
+'
+Complete definition and proof of the revised parameter-based selector
+Scope. The observations have a fixed, deterministic length m. The final output is a deterministic
+function of those observations; the algorithm samples neither a Poisson count nor an auxiliary
+random seed. The probability below is a uniform lower bound over the unknown distribution, not
+an assertion that every distribution has the same actual success rate. All constants and both
+candidate estimators are specified explicitly. The convenient integer choice is C0 = 70; the proof
+covers every C0 ≥69.00628. No optimality claim for this revised estimator is made.
+1
+Model, target, and parameters
+Let p be a probability distribution on a finite or countable alphabet. Order its positive probabilities
+nonincreasingly as p(1), p(2), . . ., adding zeros when the support is finite, and define
+S∗= | supp(p)|,
+∆r(p) =
+X
+i>r
+p(i),
+effε(p) = min{r ≥1 : ∆r(p) ≤ε}.
+(1)
+The effective support is finite for every ε > 0, even when S∗= ∞. The required pretty good
+support-size lower bound is the event
+Gp( bS) =
+n
+min{effε(p), n} ≤bS ≤min{S∗, n}
+o
+.
+(2)
+Throughout, n ≥1 is an integer, 0 < ε < 1, all logarithms are natural, and every finite decimal
+denotes an exact rational number. Put
+L = 1 + log n,
+c = 69.006275,
+Cmin = 69.00628,
+C0 ≥Cmin,
+µ = cn
+εL,
+m =
+C0n
+εL
+
+.
+(3)
+The actual data are exactly X1, . . . , Xm
+i.i.d.
+∼p. The number µ is an internal coefficient and weight
+parameter. It is not a random sample count, and it is not substituted for the actual number m of
+observations.
+2
+Complete deterministic algorithm
+2.1
+Multiscale coefficients, used for every n
+Define
+b = 64L
+µ ,
+J =
+$
+log2
+256L2
+c
+%
+,
+aj = 2jε
+8n ,
+δj = 2−j−2,
+qj = (j + 3) log 2,
+αj =
+r512
+c2j qj,
+kj = ⌈αjL⌉,
+0 ≤j ≤J.
+(4)
+Here J ≥0 and 0 < aj ≤b/2 for every active scale. Let Tk be the Chebyshev polynomial defined
+by T0(z) = 1, T1(z) = z, and Tk+1(z) = 2zTk(z) −Tk−1(z). Set
+Pj(x) = −Tkj((b + aj −2x)/(b −aj))
+Tkj((b + aj)/(b −aj))
+=
+kj
+X
+ℓ=0
+cj,ℓxℓ,
+hj(ℓ) =
+(
+1 + cj,ℓℓ!/µℓ,
+0 ≤ℓ≤kj,
+1,
+ℓ> kj.
+(5)
+
+Fixed-sample support lower bounds and confidence
+2
+In particular, cj,0 = −1 and hj(0) = 0. All these coefficients are computed once. They are kept
+fixed when the algorithm examines different prefixes of the data. The scale construction and degree
+ceilings are retained, and no initial counting-only cutoff is introduced: the multiscale parameter
+remains L0 = 1.
+2.2
+The two candidate outputs
+For every prefix length t = 0, . . . , m, define
+Ni(t) =
+t
+X
+v=1
+1{Xv = i},
+Dt =
+X
+i
+1{Ni(t) > 0},
+Zj,t =
+X
+i
+hj(Ni(t)),
+Tt = max
+(
+Dt, max
+0≤j≤J
+Zj,t −δjn
+1 + δj
+)
+,
+At = min{n + 1, max{1, ⌈Tt⌉}}.
+(6)
+Only observed labels contribute to the sums, so these are finite calculations even on a countable
+alphabet. In particular, A0 = 1. Form the deterministic weights
+wt = e−µ µt
+t!
+(0 ≤t ≤m),
+τ = 1 −
+m
+X
+t=0
+wt,
+θ = 1
+50.
+(7)
+Place mass wt at At and the remaining mass τ at 1. The lower θ-quantile of this finite probability
+measure is
+Q = min
+(
+z ∈{1, . . . , n + 1} : τ +
+m
+X
+t=0
+wt1{At ≤z} ≥1
+50
+)
+.
+(8)
+The set is nonempty because its cumulative mass at n + 1 is one. The candidates are
+bSD = min{n, Dm},
+bSQ = min{n, max{Dm, Q}}.
+(9)
+No prefix length is randomly selected. The symbol Poi(µ) will occur only as an analysis device in
+the proof.
+2.3
+Explicit confidence quantities and final selection
+Define the finite, parameter-only quantities
+Fj =
+max
+0≤ℓ≤kj+1 |hj(ℓ)|,
+Bc(n) =
+J
+X
+j=0
+F 2
+j
+nδ2
+j
+.
+(10)
+They depend on c, n only. Indeed, after the substitution y = µx, the polynomial in (5) depends
+only on
+Aj = µaj = c2j
+8L ,
+B = µb = 64L,
+kj.
+(11)
+Its coefficient of yℓis cj,ℓ/µℓ. Thus Bc(n) contains no unknown probabilities and no hidden
+supremum over distributions. A positive finite recurrence for it is proved in Appendix A.
+For n ≥2, let
+β(C0, n, ε) = P{Bin(m, ε) ≤n −1} =
+min(n−1,m)
+X
+v=0
+ 
+m
+v
+!
+εv(1 −ε)m−v.
+(12)
+For n = 1 define β = 0, since the target then is identically 1. Also set
+EQ(C0, n, ε) = Bc(n) + 100
+n + 50e−31L−1 + 50e−cn/L + 50τ,
+(13)
+q0 = 16299
+49000,
+eQ = min{q0, EQ(C0, n, ε)}.
+(14)
+
+Fixed-sample support lower bounds and confidence
+3
+The final estimator is exactly
+bS = fn,ε,m(X1, . . . , Xm) =
+( bSD,
+β(C0, n, ε) < eQ,
+bSQ,
+β(C0, n, ε) ≥eQ.
+(15)
+In particular, ties select bSQ. The branch in (15) is determined from known parameters before
+seeing the observations. It is the revision to the previous fixed-sample output rule. It does not
+choose the larger of two data-dependent answers. Although C0 is used to specify the budget, the
+right-hand side uses it only through the known integer m.
+3
+Success probability and limiting guarantee
+Theorem 1. Under (3), define
+pcert(C0, n, ε) = 1 −min{q0, β(C0, n, ε), EQ(C0, n, ε)}.
+(16)
+Then, for every finite or countable distribution p,
+Pp(Gp( bS)) ≥pcert(C0, n, ε) ≥32701
+49000 > 2
+3.
+(17)
+For n = 1, both the actual success probability and pcert equal 1. For general n, pcert is an explicit
+uniform lower bound; it need not equal the actual success probability or its infimum over p.
+Moreover, along every admissible parameter sequence,
+C0n
+1 + log n −→∞
+=⇒
+pcert(C0, n, ε) −→1.
+(18)
+The premise is equivalent to mε →∞for this budget. It covers C0 →∞and n →∞, uniformly
+in 0 < ε < 1 as specified in Section 8. It does not include fixed C0, n with only ε ↓0; Section 9
+proves that the latter requirement is impossible uniformly over p.
+4
+The observed-count candidate and two tail bounds
+Lemma 2 (Discovery coupling). For each 1 ≤r ≤n −1 with ∆r(p) ≥ε,
+Pp(Dm ≤r) ≤P{Bin(m, ε) ≤r}.
+Consequently, Pp(Gp( bSD)c) ≤β(C0, n, ε).
+Proof. Before r + 1 distinct labels have been observed, the observed set has at most r elements,
+hence mass at most 1 −∆r(p) ≤1 −ε. The conditional probability that the next label is new is
+therefore at least ε. Represent each such decision using an independent uniform variable Ut on
+[0, 1]: declare a discovery when Ut is at most its correct conditional probability, then choose the
+label according to the appropriate conditional distribution. This constructs observations with the
+correct i.i.d. law. Until the stopping time, each discovery indicator dominates 1{Ut ≤ε}.
+On {Dm ≤r} the stopping time has not occurred, so Pm
+t=1 1{Ut ≤ε} ≤Dm ≤r. The sum is
+Bin(m, ε), which proves the first claim. These uniforms are used only for the proof.
+Write s = min{effε(p), n}.
+If s = 1, the lower constraint is automatic, because m ≥1.
+Otherwise r = s −1 ≤n −1 and ∆r(p) > ε. Failure of the lower constraint is Dm ≤r, so its
+probability is at most (12). The upper constraint never fails, since Dm ≤S∗and the output is
+capped at n.
+
+Fixed-sample support lower bounds and confidence
+4
+Lemma 3 (Explicit Chernoff bounds). Let g(x) = x −1 −log x. If C0 > L, then
+β(C0, n, ε) ≤e−ng(C0/L).
+(19)
+For all parameters in (3),
+τ ≤exp
+
+−n
+εL[C0 log(C0/c) −C0 + c]
+
+≤exp
+"
+−(C0 −c)2n
+2C0εL
+#
+.
+(20)
+Proof. Set Y ∼Bin(m, ε) and λ = mε. For t > 0,
+Ee−tY = (1 −ε + εe−t)m ≤exp[λ(e−t −1)].
+When λ > n, exponential Markov with t = log(λ/n) gives
+P(Y ≤n) ≤exp[n log(λ/n) + n −λ] = e−ng(λ/n).
+Since λ/n ≥C0/L > 1 and g′(x) = 1 −1/x > 0 on (1, ∞), this proves (19); the case n = 1 is
+immediate from β = 0.
+For the deterministic number τ in (7), we may write τ = P(K > m) for an auxiliary
+K ∼Poi(µ). Its exponential moment is EetK = exp[µ(et −1)]. Using t = log(m/µ) > 0 gives
+τ ≤exp[−m log(m/µ) + m −µ]. The function x log(x/µ) −x + µ increases for x > µ. Substitute
+m ≥C0n/(εL) to obtain the first bound in (20). Finally,
+C0 log(C0/c) −C0 + c =
+Z C0
+c
+log(t/c) dt ≥
+Z C0
+c
+t −c
+C0
+dt = (C0 −c)2
+2C0
+.
+The integrand inequality follows from log(t/c) ≥(t −c)/t ≥(t −c)/C0.
+5
+A universal analytic error bound for the quantile candidate
+For analysis only, extend the i.i.d. sequence indefinitely and take K ∼Poi(µ) independently.
+Define the prefix statistics at K using the same fixed coefficients. For any finite set of labels,
+E
+Y
+i
+zNi(K)
+i
+= exp
+"
+µ
+X
+i
+pi(zi −1)
+#
+=
+Y
+i
+exp[µpi(zi −1)].
+Thus its counts are independent Poi(µpi) variables. In this section, Zj = Zj,K and D = DK.
+5.1
+Mean and variance estimates
+Lemma 4 (Mean profile). Put
+ρj =
+1
+Tkj((b + aj)/(b −aj)),
+ψj(x) = 1 + e−µxPj(x).
+For every x ≥0,
+Ehj(Poi(µx)) = ψj(x),
+(1 −ρj) min{x/aj, 1} ≤ψj(x) ≤1 + ρj,
+ρj ≤δ2
+j /2.
+(21)
+Proof. Summing the Poisson series proves the expectation identity, including x = 0. Fix a scale
+and omit its index. The Chebyshev recurrence gives Tk(cosh t) = cosh(kt), Tk(cos t) = cos(kt),
+and Tk(−z) = (−1)kTk(z). With s = a/b and ϑ = 2 artanh √s, one has (b + a)/(b −a) = cosh ϑ
+and ϑ ≥2√s. Since k ≥q/√s,
+ρ ≤2e−kϑ ≤2e−2q = 2−2j−5 = δ2/2.
+
+Fixed-sample support lower bounds and confidence
+5
+The derivatives of Tk at 1 are nonnegative, as shown in Appendix A; hence Tk is increasing
+and convex on [1, ∞). For 0 ≤x ≤a, the argument of Tk lies between 1 and (b + a)/(b −a). The
+chord inequality gives 1 + P(x) ≥(1 −ρ)x/a. On this interval −1 ≤P(x) ≤0, so ψ(x) ≥1 + P(x)
+and ψ(x) ≤1. For a ≤x ≤b, |Tk| ≤1 on [−1, 1] yields |P(x)| ≤ρ, giving both required bounds.
+For x ≥b, write z = (2x −b −a)/(b −a) ≥1. Since cosh u ≥1 + u2/2 and 4b(x −b) ≤x2,
+arcosh z ≤2
+s
+x −b
+b −a ≤
+x
+p
+b(b −a).
+Therefore e−µx|P(x)| ≤ρ provided k ≤µ
+p
+b(b −a). This holds: a ≤b/2 gives the right-hand side
+at least 64L/
+√
+2, whereas kj ≤α0(69)L+1 < 7L for L ≥1. Here αj(C) =
+q
+512/(C2j)(j +3) log 2
+decreases in j; the elementary comparison α0(69) + 1 < 7 is also checked in the accompanying
+arithmetic verifier. This completes all ranges of x.
+Independence and hj(0) = 0 imply
+Var(Zj) ≤S∗F 2
+j
+(S∗< ∞),
+Var(Zj) ≤F 2
+j ED
+for arbitrary support.
+(22)
+For the second inequality, use Ehj(Ni)2 ≤F 2
+j P(Ni > 0) and sum over labels. For countable
+support, a tail of total mass u has a Poisson total count Ku with mean µu; the absolute omitted
+statistic is at most FjKu, and EK2
+u = µu + (µu)2 →0. Finite partial sums therefore converge in
+L2, which justifies the expectations and variances used here.
+5.2
+Upper and lower error of the virtual prefix
+Lemma 5. For S∗≤n,
+P(AK > S∗) ≤64
+225Bc(n).
+(23)
+For every 1 ≤r ≤n with ∆r(p) ≥ε,
+P(AK ≤r) ≤2
+n + e−31L−1 + e−cn/L +
+2
+169Bc(n).
+(24)
+Proof. For the upper error write S = S∗≤n. Since D ≤S, AK > S implies, at some scale,
+Zj > (1 + δj)S + δjn. By (21), the deviation from the mean is at least δjn + (δj −ρj)S. Set
+v = S/n ≤1 and a = 1 −δj/2 ≤1. Chebyshev’s inequality and (22) give the bound
+F 2
+j
+nδ2
+j
+v
+(1 + av)2 ≤
+F 2
+j
+nδ2
+j (2 −δj/2)2 ≤64
+225
+F 2
+j
+nδ2
+j
+.
+The middle inequality follows because v/(1 + av)2 has derivative (1 −av)/(1 + av)3 ≥0 on [0, 1].
+The last uses δj ≤1/4. Summing over scales proves (23).
+For the lower error, first suppose ν := ED > 2n. The occupancy indicators are independent
+Bernoulli variables, so Var(D) ≤ν. Since AK ≤r implies D ≤n,
+P(AK ≤r) ≤
+ν
+(ν −n)2 ≤2
+n.
+The last function decreases for ν > n. In the remaining cases ED ≤2n, so Var(Zj) ≤2nF 2
+j .
+If p(r) ≥b/2, observing every one of the first r labels and at least one tail label forces D > r.
+A union bound gives
+P(AK ≤r) ≤re−µb/2 + e−µ∆r(p) ≤e−31L−1 + e−cn/L.
+Here n = eL−1, µb = 64L, and µε = cn/L.
+
+Fixed-sample support lower bounds and confidence
+6
+If p(r) < a0, all tail probabilities are below a0, and (21) gives
+EZ0 ≥(1 −ρ0)∆r(p)
+a0
+≥31
+32 8n = 31
+4 n.
+The threshold (1 + δ0)r + δ0n is at most 3n/2. Thus the gap exceeds 13δ0n.
+Otherwise, a0 ≤p(r) < b/2. There is an active j with aj ≤p(r) < 2aj, because aJ ≤b/2 < 2aJ.
+Each first-r probability contributes one to P
+i min{pi/aj, 1}. For a tail probability pi ≤p(r),
+min{pi/aj, 1} ≥pi/p(r). Hence
+X
+i
+min{pi/aj, 1} ≥r + ∆r(p)
+p(r)
+≥r + 16δjn.
+Using r ≤n and ρj ≤δ2
+j /2, the downward gap is
+EZj −(1 + δj)r −δjn ≥(1 −ρj)(r + 16δjn) −(1 + δj)r −δjn
+≥δjn
+
+14 −δj
+2 −8δ2
+j
+
+> 13δjn.
+In either of the last two cases, Chebyshev’s inequality bounds the failure probability by
+2F 2
+j /(169nδ2
+j ). All cases together are bounded by the sum in (24); replacing a maximum by that
+sum is valid since every displayed term is nonnegative.
+5.3
+Deterministic quantile conversion
+Lemma 6. For all parameters in (3),
+Pp(Gp( bSQ)c) ≤EQ(C0, n, ε).
+(25)
+Proof. For fixed observations, use the finite probability measure in (8). If S∗< n and Q > S∗, its
+mass above S∗exceeds 1 −θ. That mass has expectation
+E
+m
+X
+t=0
+wt1{At > S∗} = P(AK > S∗, K ≤m) ≤64
+225Bc(n).
+The atom at 1 cannot create an upper error, and Dm ≤S∗. Markov’s inequality therefore bounds
+the upper error of bSQ by 50
+49
+64
+225Bc(n). For S∗≥n the upper error is impossible.
+Let s = min{effε(p), n}. If s = 1, the lower error is impossible. Otherwise set r = s−1 ≤n−1,
+so ∆r(p) > ε. Lower failure implies Q ≤r, which forces mass at least θ at values at most r. Its
+expectation is
+τ + P(AK ≤r, K ≤m) ≤τ + 2
+n + e−31L−1 + e−cn/L +
+2
+169Bc(n).
+A second application of Markov bounds the lower error by fifty times the right-hand side. No
+independence between the prefixes, or between Q and Dm, is used.
+Adding the two error bounds gives a coefficient of Bc(n) equal to
+50
+49
+64
+225 + 100
+169 = 128
+441 + 100
+169 = 65732
+74529 < 1.
+Increasing this coefficient to one gives exactly (13), proving the claim.
+
+Fixed-sample support lower bounds and confidence
+7
+6
+The coefficient bound needed for all large n
+The following explicit estimate is proved in Appendix A, including the degree ceilings. It is the
+only coefficient estimate needed for the uniform constant in Theorem 1.
+Lemma 7 (A finite formula controlling the entire tail). For c = 69.006275 and every L =
+1 + log n ≥32,
+Bc(n) ≤B(L) := .123 exp(−L/20000000) + .132 exp[−.11(L −32)]
++ .060 exp[−.304(L −32)]
++ .001614(L/32)2 exp[−.49(L −32)]
++ .00159(L/32)5 exp[−.944(L −32)].
+(26)
+Each term tends to zero as L →∞, and
+B(L) < .318204 < .32
+(L ≥32).
+(27)
+The five terms respectively control scale 0, scale 1, scale 2, scales 3 through 7, and all scales
+j ≥8. This is an analytic bound on the whole unbounded range; it is not a finite grid in n. In
+particular, Bc(n) →0 as n →∞.
+7
+Proof of the confidence theorem
+7.1
+Small range: the counting candidate already has small error
+Suppose 1 ≤L ≤40. Since C0 > 69, Lemma 3 applies. The function g is increasing for x > 1, and
+g(x) =
+Z x
+1
+u −1
+u
+du ≥(x −1)2
+2x
+(x ≥1).
+(28)
+Using n = eL−1, the following bounds are all strict:
+Range of L
+Lower bound for ng(C0/L)
+Reason
+[1, 4]
+69/4 −1 −3 = 53/4
+log(69/4) < 3, n ≥1
+[4, 8]
+23(69/8 −1 −3) = 37
+n ≥e3 > 23
+[8, 40]
+27(69/40 −1)2/(2 · 69/40) > 19
+(28), n ≥e7 > 27
+All exceed 8. The positive Taylor series gives e > 8/3; (8/3)3 > 69/4 and (8/3)8 > 1000 justify
+the logarithmic and exponential comparisons above. Thus
+β(C0, n, ε) <
+1
+1000
+(L ≤40).
+(29)
+For n = 1 this follows directly from the definition β = 0.
+7.2
+Large range: the quantile candidate has small error
+Suppose L ≥40. The function (C0 −c)2/C0 increases for C0 > c, and eL−1/L increases for L > 1.
+Since Cmin −c = 1/200000, (20) and e > 8/3 imply
+(C0 −c)2n
+2C0εL
+> (1/200000)2(8/3)39
+80 · 69.00628
+> 20,
+τ < 2−20.
+(30)
+The final comparison is an exact rational inequality. Also n > 239, 31L+1 ≥1241, and cn/L > 69,
+since n ≥1 + log n = L. Lemma 7 gives
+EQ < 8
+25 + 100
+239 +
+50
+21241 + 50
+269 + 50
+220 < 321
+1000 < q0.
+(31)
+Every comparison in (30)–(31) is checked with integer or rational arithmetic in the supplied
+verifier.
+
+Fixed-sample support lower bounds and confidence
+8
+7.3
+Why the deterministic selection is valid
+Equations (29) and (31) show that for every admissible parameter choice,
+min{β, EQ} < q0.
+(32)
+If (15) selects bSD, then β < min{q0, EQ}, so Lemma 2 bounds its failure probability by
+min{q0, β, EQ} = β.
+If it selects bSQ, then β ≥min{q0, EQ}.
+It is impossible in this case
+that EQ ≥q0, because that would give β ≥q0, contradicting (32). Therefore EQ < q0 and
+EQ ≤β. Lemma 6 bounds failure by min{q0, β, EQ} = EQ. This proves (17). The inequality
+32701/49000 > 2/3 is equivalent to 98103 > 98000. This argument does not need any finite-n
+numerical certificate from the earlier Poisson estimator.
+8
+Limits of the explicit confidence function
+8.1
+Increasing C0
+For each fixed n, eventually C0 > L, and ng(C0/L) →∞. By (19), β →0, uniformly over
+0 < ε < 1. Since 1 −pcert ≤β, this proves pcert →1. In this regime the observed-count candidate
+supplies the needed consistency; the internal coefficient parameter c stays fixed.
+8.2
+Increasing n
+Let ∆= Cmin −c = 1/200000. Uniformly over C0 ≥Cmin and 0 < ε < 1, (20) gives
+τ ≤exp
+"
+−∆2n
+2CminL
+#
+−→0.
+(33)
+The other terms in (13) vanish as well: Bc(n) →0 by (26), 100/n →0, e−31L−1 →0, and
+e−cn/L →0 because n/L →∞. Thus EQ →0 uniformly in those parameters, and 1 −pcert ≤EQ
+proves the claimed limit. Retaining e−cn/L in the proof is essential: replacing it by the constant
+e−c would not establish this limit.
+8.3
+The joint sufficient condition
+Write A = C0n/L. The budget rounding satisfies
+A ≤mε < A + ε ≤A + 1.
+(34)
+Hence A →∞if and only if mε →∞. To prove (18) for mixed sequences, fix any u > 0. The
+preceding large-n bound supplies an integer N such that EQ < u for every n ≥N, uniformly over
+the remaining parameters. For the finite set 1 ≤n < N, as A →∞, C0 = AL/n →∞uniformly
+over that set; the first part of this section gives β < u eventually. Thus 1−pcert ≤min{β, EQ} < u
+eventually in both ranges. Since u > 0 was arbitrary, the joint limit follows.
+9
+Why the unrestricted m →∞requirement is impossible
+Proposition 8. For any deterministic estimator based on m observations, any n ≥2, and
+0 < ε < 1/2,
+inf
+p Pp(Gp( bS)) ≤1 −(1 −ε)m.
+(35)
+Consequently, for fixed finite C0, n ≥2 under the stated budget,
+lim sup
+ε↓0
+inf
+p Pp(Gp( bS)) ≤1 −exp
+
+−
+C0n
+1 + log n
+
+< 1.
+(36)
+
+Fixed-sample support lower bounds and confidence
+9
+Proof. Under the point mass at label 1, the data are always (1, . . . , 1), and success requires output
+1. If the estimator outputs anything else on that input, its worst-case success probability is zero
+and (35) is immediate. Otherwise consider the distribution (1−q, q) with ε < q < 1/2. Its support
+and ε-effective support both equal 2, so success requires output 2. With probability (1 −q)m the
+data are nevertheless (1, . . . , 1), and the output is 1. Thus the infimum over distributions is at
+most 1 −(1 −q)m for every such q. Let q ↓ε to obtain (35). One must take this limit from above:
+at q = ε itself the effective support would be 1.
+For fixed A = C0n/L, (34) gives mε →A as ε ↓0, while log(1 −ε)/ε →−1. Therefore
+(1 −ε)m →e−A, proving (36).
+The distribution in this obstruction varies with ε. For a fixed distribution, every fixed finite
+collection of positive-probability labels is eventually observed almost surely, so min(n, Dm) →
+min(n, S∗) as m →∞. That pointwise assertion does not imply a bound uniform over all p. The
+condition C0n/L →∞above is a sufficient condition; we do not claim it is necessary for every
+possible sequence with ε ↑1.
+10
+A confidence budget when ε ↓0
+For n ≥2 and ε < 1/2, if a deterministic estimator has uniform success at least 1 −δ, (35)
+necessarily gives
+m ≥
+log(1/δ)
+−log(1 −ε) = 1 + O(ε)
+ε
+log 1
+δ .
+(37)
+Thus keeping mε bounded cannot force a uniform error to zero.
+For an explicit sufficient choice within the present algorithm, set
+C0(ε) = max
+
+70, 2L + 8L
+n log 1
+ε
+
+.
+(38)
+Then λ = mε ≥2n + 8 log(1/ε). By the Chernoff calculation above and (28),
+β ≤exp
+"
+−(λ −n)2
+2λ
+#
+≤e−λ/8 ≤e−n/4ε < ε
+(n ≥2).
+The second inequality uses λ ≥2n, hence λ −n ≥λ/2.
+Consequently the revised selector
+has uniform success greater than 1 −ε.
+This is a simple sufficient budget, not an optimal
+confidence/sample-complexity claim. For n = 1, success is already one.
+11
+Evaluation and reproducibility
+The definition uses exact real arithmetic. It requires only the label counts, finite coefficient
+tables, finite sums, and standard exponential and logarithmic functions; it does not require the
+probabilities pi. The binomial and Poisson expressions are evaluated as probabilities, not sampled.
+When τ ≥1/50, the quantile is Q = 1 and bSQ = bSD. More generally the estimate is always at
+least min(n, Dm), but it need not be strictly larger.
+All prefixes can be evaluated in one pass. When the count of Xt changes from v to v + 1,
+update
+Zj ←Zj + hj(v + 1) −hj(v),
+D ←D + 1{v = 0}.
+Compute At and add wt to its output bucket, using wt = wt−1µ/t. Add τ to the bucket for 1 and
+take the specified quantile. With the coefficient tables and n + 1 buckets, the data processing
+uses O(m(J + 1) + n) arithmetic operations. The mathematical proof does not assert correctness
+under arbitrary floating-point rounding; robust evaluation of the displayed real quantities is a
+separate numerical task.
+
+Fixed-sample support lower bounds and confidence
+10
+The accompanying archive contains this PDF, one standalone LaTeX source, and a short
+exact arithmetic verifier with its output. The verifier checks the finite rational and transcendental
+endpoint comparisons in the analytic proof using outward-rounded rational intervals. No simulation
+and no large finite-n search is used. The complete mathematical reductions and the unbounded
+parameter range are proved in the text and the appendix that follows.
+A
+Coefficient envelopes and the limit of Bc(n)
+This appendix proves the explicit bound on Bc(n) used in the main text. To describe endpoint
+bounds, define, for every C > 0,
+αj(C) = (j + 3) log 2
+r 512
+C2j ,
+H(α) = α arsinh(α/32) −
+p
+1024 + α2 + 32.
+Thus the algorithm uses αj = αj(c), where c = 69.006275. The estimates below imply, for L ≥32,
+Bc(n) < B(L) := .123 exp
+
+−
+L
+20000000
+
++ .132e−.11(L−32) + .060e−.304(L−32)
++ .001614
+ L
+32
+2
+e−.49(L−32) + .00159
+ L
+32
+5
+e−.944(L−32).
+(39)
+In particular, Bc(n) < .318204 < .32 in this range and Bc(n) →0 as n →∞. All finite decimals
+in this appendix are exact rational numbers. We will account explicitly for the degree ceilings, the
+displacement of the Chebyshev argument from 1, and the number of active scales.
+A.1
+Positive coefficients and a finite recurrence
+Fix a scale and suppress its index. Write
+A = µa = c2j
+8L ,
+B = µb = 64L,
+M = B −A,
+ω = k2A
+M ,
+uℓ= |cℓ|ℓ!
+µℓ.
+For endpoint comparisons, the same formulas will also be considered with c replaced by C ∈[69, 70].
+The differentiated Chebyshev differential equation is
+(z2 −1)T (ℓ+2)
+k
+(z) + (2ℓ+ 1)zT (ℓ+1)
+k
+(z) −(k2 −ℓ2)T (ℓ)
+k (z) = 0.
+(40)
+The initial equation follows by twice differentiating Tk(cos θ) = cos(kθ), and its successive
+derivatives give (40). Evaluation at z = 1 yields
+T (ℓ)
+k (1) =
+Qℓ−1
+h=0(k2 −h2)
+(2ℓ−1)!!
+> 0
+(1 ≤ℓ≤k).
+(41)
+Taylor expansion at 1 shows that these derivatives are positive for z ≥1. Since the argument of
+Tk in P(x) decreases with x, cℓhas sign (−1)ℓ+1. Consequently,
+u0 = 1,
+h(0) = 0,
+h(ℓ) = 1 + (−1)ℓ+1uℓ(1 ≤ℓ≤k),
+h(ℓ) = 1 (ℓ> k),
+and F ≤1 + max1≤ℓ≤k uℓ.
+For an exact recurrence, introduce the polynomial with positive coefficients
+H(y) = −P(−y/µ) = ρTk
+A + B + 2y
+M
+
+=
+k
+X
+ℓ=0
+uℓ
+ℓ! yℓ.
+Substitution into the Chebyshev equation gives
+(y + A)(y + B)H′′(y) +
+
+y + A + B
+2
+
+H′(y) −k2H(y) = 0.
+
+Fixed-sample support lower bounds and confidence
+11
+Indeed, if z = (A + B + 2y)/M, then z2 −1 = 4(y + A)(y + B)/M 2 and zM/2 = y + (A + B)/2.
+Equating coefficients of yℓ/ℓ! now gives
+ABuℓ+2 + (A + B)(ℓ+ 1/2)uℓ+1 −(k2 −ℓ2)uℓ= 0.
+Put Rℓ= uℓ+1/uℓ, with uk+1 = 0. All uℓthrough degree k are positive. Therefore the coefficients
+are computed by the backward and forward recurrences
+Rk = 0,
+Rℓ=
+k2 −ℓ2
+(A + B)(ℓ+ 1/2) + ABRℓ+1
+(ℓ= k −1, . . . , 0),
+u0 = 1,
+uℓ+1 = uℓRℓ
+(ℓ= 0, . . . , k −1).
+(42)
+In particular, all denominators are positive, and this is a finite calculation from (c, n, j) alone.
+For an analytic bound, Taylor-expand T (ℓ)
+k
+at 1, using the displacement 2A/M. Formula (41)
+gives
+T (ℓ+r)
+k
+(1)
+T (ℓ)
+k (1)
+≤
+ 
+k2
+2ℓ+ 1
+!r
+.
+All Taylor terms are nonnegative. Bounding their sum by the corresponding exponential series
+proves
+uℓ≤ρ Aℓexp
+
+2ω
+2ℓ+ 1
+
+,
+Aℓ= 4ℓℓ! k(k + ℓ−1)!
+(2ℓ)!(k −ℓ)!Mℓ.
+(43)
+The product expression also gives
+Aℓ+1
+Aℓ
+= 2(k2 −ℓ2)
+M(2ℓ+ 1).
+(44)
+Finally, with s = A/B,
+ρ =
+1
+cosh(kθ),
+θ = 2 artanh √s ≥2√s,
+k√s ≥qj.
+Hence
+ρ ≤2e−2qj = 2−2j−5 = δ2
+j /2.
+(45)
+A.2
+An elementary factorial bound with cancellation of its constant
+Define ar = log(r!) −(r + 1
+2) log r + r. For z = 1/(2r + 1),
+ar −ar+1 = (r + 1
+2) log(1 + 1/r) −1 =
+∞
+X
+h=1
+z2h
+2h + 1.
+This is positive and strictly smaller than
+z2
+3(1 −z2) =
+1
+12r(r + 1).
+The latter sequence is summable. Thus ar converges to a real constant γ, and summing the
+differences from r to infinity yields
+log(r!) = (r + 1
+2) log r −r + γ + er,
+0 < er <
+1
+12r.
+(46)
+Its constant need not be evaluated: it cancels from the factorial ratio in (43). Specifically, write
+(k + ℓ−1)! = (k + ℓ)!/(k + ℓ) and substitute (46). For 1 ≤ℓ< k, this gives
+Aℓ≤
+k
+p
+2(k2 −ℓ2) exp
+ 1
+12ℓ+
+1
+12(k + ℓ)
+
+eΨ(ℓ),
+Ψ(x) = (k + x) log(k + x) −(k −x) log(k −x) −x log(Mx) −x.
+(47)
+
+Fixed-sample support lower bounds and confidence
+12
+Here the logarithmic error is eℓ+ ek+ℓ−e2ℓ−ek−ℓ< 1/(12ℓ) + 1/(12(k + ℓ)).
+First consider j = 0, 1, 2. For 69 ≤C ≤70 and L ≥32, the corresponding degree satisfies
+k ≥150: it is enough to check 32α2(70) > 149, since αj(C) decreases with both j and C. Thus,
+when 1 ≤ℓ≤k/4,
+Aℓ≤
+r 8
+15 exp
+ 1
+12 +
+1
+12 · 151
+
+eΨ(ℓ) < .795eΨ(ℓ).
+(48)
+This restricted range of ℓsuffices. For ℓ≥⌊k/4⌋, (44) implies
+Aℓ+1
+Aℓ
+≤
+4k2
+M(k −2) < .362 < 1.
+For the last uniform bound, one can use the two endpoint inequalities
+k
+M ≤
+α0(69) + 1/32
+64
+ 1 −70 · 4/(512 · 322)
+,
+k
+k −2 ≤150
+148.
+The displacement factor in (43) also decreases with ℓ. Therefore the maximum of the right-hand
+side over 1 ≤ℓ≤k is attained within 1 ≤ℓ≤⌊k/4⌋.
+A.3
+The sharp exponent and the first three scales
+For 0 < x < k,
+Ψ′(x) = log k2 −x2
+Mx
+,
+Ψ′′(x) = −
+2x
+k2 −x2 −1
+x < 0.
+Its unique maximizing point and maximum are consequently
+x∗=
+√
+M2 + 4k2 −M
+2
+,
+G(k, M) = k arsinh(2k/M) −x∗.
+(49)
+Indeed, Mx∗= k2 −x2
+∗; substituting this identity into Ψ(x∗) gives the displayed value. Direct
+differentiation gives
+G(αL, 64L) = LH(α),
+H′(α) = arsinh(α/32) > 0,
+∂kG = arsinh(2k/M),
+∂MG = −x∗/M.
+(50)
+We next bound the displacement factor without losing the sharp exponent. If ℓ≥x∗/2, its
+exponent is at most 2ω/(x∗+ 1). If 1 ≤ℓ< x∗/2, then, for x∗/2 ≤z ≤x∗,
+Ψ′(z) = log k2 −z2
+Mz
+≥log x∗
+z .
+Thus
+G −Ψ(ℓ) ≥
+Z x∗
+x∗/2
+log(x∗/z) dz = 1 −log 2
+2
+x∗.
+Using 2ℓ+ 1 ≥3 in this second case, the two cases combine to give
+Ψ(ℓ) +
+2ω
+2ℓ+ 1 ≤G + max
+
+2ω
+x∗+ 1, 2ω
+3 −1 −log 2
+2
+x∗
+
+.
+(51)
+The following endpoint expressions handle every L ≥32, every 69 ≤C ≤70, and j = 0, 1, 2:
+α−= αj(70),
+α+ = αj(69),
+s+ =
+70 2j
+512 · 322 ,
+Wj = q2
+j
+(1 + 1/(32α−))2
+1 −s+
+,
+Xj = 32
+ q
+1024 + α2
+−−32
+,
+rj = α+ + 1/32
+64(1 −s+).
+
+Fixed-sample support lower bounds and confidence
+13
+The inequalities k ≤αj(C)L + 1 and M = 64L(1 −C2j/(512L2)) give ω ≤Wj, x∗≥Xj, and
+k/M ≤rj. By (50), increasing k by at most 1 and decreasing M from 64L by at most 70 2j/256
+gives
+G(k, M) ≤LH(αj(C)) + Dj,
+Dj = arsinh(2rj) +
+q
+1 + 4r2
+j −1
+2
+70 2j
+256 .
+(52)
+Define
+Ej = max
+(
+2Wj
+Xj + 1, 2Wj
+3
+−1 −log 2
+2
+Xj
+)
+,
+bj = 2−2j−5 · .795 eEj+Dj.
+Equations (43), (45), (48), (51), and (52) imply
+Fj ≤1 + bjeLH(αj(C)) ≤
+
+bj + e−32H(αj(70))
+eLH(αj(C)).
+The second inequality uses L ≥32 and the monotonicity of H. The explicit endpoint expressions
+above satisfy the following rational bounds, verified by the arithmetic procedure described below.
+The second column bounds bj + e−32H(αj(70)).
+j
+Coefficient bound
+Rate bound
+Bound on vj
+0
+.053
+H(α0(c)) < 1/2
+.123
+1
+.16
+H(α1(69)) < .445
+.132
+2
+1.2
+H(α2(69)) < .348
+.060
+Here and below vj = F 2
+j /(nδ2
+j ), so Bc(n) = P
+j vj. The strict rate bound in row zero will be
+verified just below. For example, the second row gives
+v1 ≤64(.16)2e e−.11L < .132e−.11(L−32).
+The third row likewise gives v2 < .060e−.304(L−32).
+For the zeroth scale, a strict exponent gap is essential. Substituting the exact rational number
+c = 69.006275, define
+η = 1 −2H
+
+3 log 2
+q
+512/c
+
+.
+Outward-rounded rational evaluation gives
+523067848
+1016
+< η < 523067849
+1016
+,
+η >
+1
+20000000 > 0.
+(53)
+Consequently,
+v0 ≤16(.053)2e e−ηL < .123 exp
+
+−
+L
+20000000
+
+.
+(54)
+This is the step that would fail if the non-strict inequality H(α0(c)) ≤1/2 were used alone.
+A.4
+Scales 3 through 7
+From (42), with t = k2/B = k2/(64L),
+Rℓ≤
+t
+ℓ+ 1/2,
+uℓ≤u1
+tℓ−1
+(ℓ−1)! ≤u1et
+(ℓ≥1).
+The first inequality uses A + B ≥B and Rℓ+1 ≥0; multiplying it for 1 ≤ℓgives the second.
+Differentiating Tk(cosh θ) = cosh(kθ) once also gives
+u1 = k tanh(kθ)
+√
+AB
+≤αj(c)L + 1
+√
+8c2j
+.
+
+Fixed-sample support lower bounds and confidence
+14
+It follows that
+Fj ≤1 + αj(c)L + 1
+√
+8c2j
+exp
+ 
+αj(c)2
+64
+L + αj(c)
+32
++
+1
+2048
+!
+.
+(55)
+The final summand in the exponent bounds 1/(64L) because L ≥32.
+Put a+
+j = αj(69) and βj = (a+
+j )2/64, and define
+Wj(L) = e1−L
+δ2
+j
+"
+1 +
+a+
+j L + 1
+√
+8 · 69 · 2j eβjL+a+
+j /32+1/2048
+#2
+.
+Then vj ≤Wj(L). Since L ≥32, a+
+j L + 1 ≤(L/32)(32a+
+j + 1) and (L/32)eβj(L−32) ≥1. Therefore
+Wj(L) ≤Wj(32)
+ L
+32
+2
+e−(1−2βj)(L−32).
+The same rational certificate verifies 2βj < .51 and these five endpoint bounds:
+j
+3
+4
+5
+6
+7
+Bound on Wj(32)
+.00160
+.0000126
+.00000039
+.000000052
+.000000032
+Their sum is .001613074 < .001614. Hence
+7
+X
+j=3
+vj < .001614
+ L
+32
+2
+e−.49(L−32).
+(56)
+The right-hand side decreases for L ≥32, since its logarithmic derivative is 2/L −.49 < 0.
+A.5
+A sum over all scales j ≥8
+The sequence αj(C) decreases with j, because
+αj+1(C)
+αj(C)
+=
+j + 4
+√
+2(j + 3) ≤
+4
+3
+√
+2 < 1.
+For j ≥8 and L ≥32, the earlier bound on t thus gives
+t
+L ≤(α8(69) + 1/32)2
+64
+< .028.
+For an active scale, 2j ≤256L2/c, which also implies
+u1
+δj
+≤L
+c (32qj + 16
+√
+2),
+δ−1
+j
+≤1024L2
+c
+,
+qj ≤log 2048L2
+c
+.
+Define q∗(L) = log(2048L2/69). Since q∗(32) > 2, the derivative of q∗(L)/L is (2 −q∗(L))/L2 < 0
+for L ≥32. Consequently,
+Fj
+δj
+≤L2
+69
+ 
+1024 + 32q∗(L) + 16
+√
+2
+L
+!
+e.028L
+≤1024 + q∗(32) + 1/
+√
+2
+69
+L2e.028L < 15.1L2e.028L.
+The number of active scales satisfies
+J + 1 ≤1 + log(256L2/69)
+log 2
+≤L.
+
+Fixed-sample support lower bounds and confidence
+15
+The last inequality is verified at L = 32; its left-hand envelope has derivative 2/(L log 2) < 1, so it
+continues to hold thereafter. Since n = eL−1, summing over all these scales gives
+J
+X
+j=8
+vj ≤15.12eL5e−.944L
+< .00159
+ L
+32
+5
+e−.944(L−32).
+(57)
+The endpoint comparison is 15.12e 325e−.944·32 < .00159. The displayed envelope decreases for
+L ≥32, since its logarithmic derivative is 5/L −.944 < 0.
+A.6
+Combining the bounds and taking the limit
+Combining (54), the bounds for j = 1, 2, (56), and (57) proves (39). Each term decreases for
+L ≥32, and
+.123 + .132 + .060 + .001614 + .00159 = .318204 < .32.
+This proves the asserted uniform numerical bound. By (53), the first term has a strictly negative
+exponential rate. Each remaining term is an exponentially decreasing function multiplied by a
+constant or a fixed power of L. Thus every term tends to zero as L →∞, proving Bc(n) →0
+without an unspecified asymptotic remainder. Only this appendix’s explicit envelope requires
+L ≥32; the main text’s structural probability bounds hold for every n ≥1.
+A.7
+Finite rational verification of the constants
+The script verify_tail_audit.py uses Python’s standard library and the unchanged local module
+power_interval.py. It verifies 39 finite endpoint comparisons and records their full rational
+enclosures in tail_audit_report.json. The verifier does not sample a grid of L, n, or unknown
+probabilities. The unbounded ranges are covered by the analytic monotonicity and explicit
+envelopes proved above.
+Every interval endpoint has denominator 2120, and each arithmetic operation is rounded
+outwards. Integer square roots bound square roots. For exponentials, range reduction first makes
+0 ≤x ≤1/8; the algorithm uses the first 41 Taylor terms and the remainder bound
+0 ≤ex −
+40
+X
+r=0
+xr
+r! ≤x41
+41!
+1
+1 −x/42,
+then repeatedly squares the resulting interval. Negative exponents are handled by reciprocals.
+For a logarithm, powers of 2 are first removed so that the argument y lies in [1, 2].
+With
+z = (y −1)/(y + 1) ∈[0, 1/3], the bound is
+log y = 2
+79
+X
+r=0
+z2r+1
+2r + 1 + R,
+0 ≤R ≤
+2z161
+161(1 −z2).
+The same formula with z = 1/3 bounds log 2, and arsinh x = log(x+
+√
+1 + x2). Thus the strict gap
+(53) and every numerical comparison in the tables are certified by finitely many integer operations
+and explicit series remainders.

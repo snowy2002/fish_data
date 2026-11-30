@@ -1,0 +1,19 @@
+{
+  "sample_totals": {
+    "bbs_all_group_summary": 20103632,
+    "epa_nrsa_all_group_summary": 1473572,
+    "ltrm_all_group_summary": 8347348,
+    "midfish_all_group_summary": 58146917,
+    "nrmn_all_group_summary": 28415604,
+    "complete_surveys": 28415604,
+    "historical": 50994
+  },
+  "including_two_scopes": 289907342,
+  "total_sample_budget_cap": 300000000,
+  "candidate_upper_per_repartition": 282782,
+  "old_median_risk": 0.04607890250158712,
+  "reserved_count_risk": 0.001,
+  "additional_repartition_risk_upper": 0.002663804369535744,
+  "total_failure_upper": 0.04974270687112286,
+  "assumes": "Same fixed group roster and sizes, iid observations within each group, independent uniform permutation for each trial. A union bound across trials requires no between-permutation independence. Applies to the specified 95% block procedure, not exploratory unamplified outputs."
+}

@@ -1,0 +1,18 @@
+{
+  "any_partition_bounds.csv": "87d15d187cb8e296b515c8882d35f0e8eb5826e51067d9edc2f00910f30150ea",
+  "shuffle_summary.csv": "7264ddfa8d239f1fcae60476fbc66a8127d8a0e588f9a88a51d192d1cf6e7239",
+  "report.html": "cad560eaaadef1503716e56a32ec84cdee8db2745bcbda5616e597994dc9abf4",
+  "fish_shuffles.csv": "bb63a55f93ddf92e9a4c25ef9d61599179c5ad5682247f974c10f24870843e8d",
+  "report.py": "1c0b473574153e60feb7a9e17dedb0ead2b939e48d8018e174a7c310d8144c30",
+  "partition_trials.csv": "0985e9c68ad9fe4de27cd17c5adb56b95f88b563449c5cce4dc1ebf84f16942e",
+  "selection_risk.json": "37f822aebbf255c8849b390d40aa35d53fc2da578743bec122206d5db3e11836",
+  "partitions.py": "4f71114b85a270bdaa39c86ca65c6bdd24e9cb21ffe6608a9bffeddc2d0e205b",
+  "protocol.json": "8d08222bf7cca1f4b48e5e9e3b6301eadbc9f0ff3f2ed407ce96fc956e9e9d9d",
+  "partition_results.json": "7fb5a7debe1194c732a604673f6e3636bc24e6e9b747678354504cabd1aee12e",
+  "checks.json": "2e2cc811b96fb8d6567c0b5dd46c6593cd068d5da0a8f2456779f2a6c96ec165",
+  "design.py": "4ee6f391f755d82ee25dec3381af45adf954e12a45b08f60a3ebf760944044ac",
+  "focal_orders.py": "56b06aa356deac7685059dcfa516e6acdab77e6de4395dcf0cc4b5b397701eed",
+  "focal_results.json": "139570782dcf8cac98b360257c84caaed1c8be3c09c5f6634ccfc2fa9269aadc",
+  "plus5_certificate.csv": "2b0ff6c8b8a345878ca1d3187b2cbbcf8e1f866652f1cec9d9b509a73072d0c4",
+  "all_shuffles.csv": "76ab1833dbeafa1ba0391f905b014fc0d0e0fb83238463bbc6f58337fbe202ac"
+}

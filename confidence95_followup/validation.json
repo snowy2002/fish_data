@@ -1,0 +1,9 @@
+{
+  "two_focal_binomial_tails_crosschecked": true,
+  "focus_replayed_from": "/home/snowy/fish_data/gain5_20261130/replay.py",
+  "family_validity": "Uniform high-probability statements are for the specified iid fixed-size model and family. For the median experiment independence is over observations and the single independent permutation. No assumption of independence between candidate groups.",
+  "primary_proofs": [
+    "/home/snowy/fish_data/support_fixed_m_explicit_confidence.pdf",
+    "/home/snowy/fish_data/support_fixed_m_explicit_confidence (1).pdf"
+  ]
+}

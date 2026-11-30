@@ -1,0 +1,10 @@
+{
+  "input_groups": 14,
+  "block_size_count": 341,
+  "majority": 171,
+  "checked_group_internal_sizes": 1810,
+  "all_certified": true,
+  "worst_block_count": 334,
+  "unresolved_rows": 0,
+  "scope": "All feasible internal integer N>D for the 14 eligible groups in these saved splits. A successful bound applies to all prefix weights and within-block orders. It does not compare different block partitions or different confidence methods."
+}

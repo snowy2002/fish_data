@@ -1,0 +1,13 @@
+{
+  "audit": {
+    "input_rows": 1914733,
+    "retained_rows": 1902535,
+    "retained_counts": 28415604
+  },
+  "source": "/home/snowy/OSST/data/public_ecology/02_community_abundance/reef_life_survey/raw/NRMN_global_reef_fish_20261104.csv",
+  "sha256": "f85c295115bba0da4fe65a3222dc84d843a6a15a1fca3aacabe649fe9e481a72",
+  "candidate_groups": 13007,
+  "all_surveys": 36331,
+  "all_region_year_groups": 563,
+  "scope": "Complete natural survey or program/ecoregion/year groups; method 1, positive integer counts, binomial species only. Overlapping grouping schemes, NOT independent populations."
+}

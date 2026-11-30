@@ -1,0 +1,57 @@
+{
+  "groups": 13050,
+  "sample_cap": 1762118,
+  "group_sizes_allow_gain": 14,
+  "group_sizes_allow_plus5": 14,
+  "single_run": {
+    "max_n": 403060,
+    "count_union_bound": "[1.15816189772047155e-19 +/- 2.05e-37]",
+    "count_bound_per_group": "[4.41803702438534373e-25 +/- 4.59e-43]",
+    "lifted_single_confidence_ceiling": "131/196",
+    "old_selector": "count for all admissible caps at these budgets",
+    "count_uniformity": "For each n use epsilon0=69*n/(m*(1+ln n)). Monotonicity of effective support covers larger epsilons. Sum over n and group slots."
+  },
+  "focal": [
+    {
+      "source": "winner.json",
+      "m": 2429,
+      "D": 99,
+      "n": 104,
+      "C0": 72,
+      "epsilon": "[0.546274143752960111 +/- 3.62e-19]",
+      "frozen_order_quantile": 104,
+      "old_selector": 99,
+      "selector_failure_upper": "[2.64159863586449776e-642 +/- 2.93e-660]",
+      "lifted_failure_upper": "65/196 + [2.64159863586e-642 +/- 4.50e-654]",
+      "fixed_design_k": 23,
+      "block_size_from_existing": 105,
+      "largest_block_cap": 3,
+      "min_full_budget_for_n_at_C70_epsilon_below_1": 29670,
+      "total_needed_same_parameters": 55867
+    },
+    {
+      "source": "fish_only.json",
+      "m": 2428,
+      "D": 98,
+      "n": 103,
+      "C0": 72,
+      "epsilon": "[0.542172455330323828 +/- 4.29e-19]",
+      "frozen_order_quantile": 103,
+      "old_selector": 98,
+      "selector_failure_upper": "[1.17226440014765555e-634 +/- 5.55e-653]",
+      "lifted_failure_upper": "65/196 + [1.17226440015e-634 +/- 2.35e-646]",
+      "fixed_design_k": 23,
+      "block_size_from_existing": 105,
+      "largest_block_cap": 3,
+      "min_full_budget_for_n_at_C70_epsilon_below_1": 29440,
+      "total_needed_same_parameters": 55844
+    }
+  ],
+  "k": 341,
+  "median_configurations": 202,
+  "block_evaluations": 68882,
+  "family_median_failure_bound": 0.04607890250158712,
+  "max_gain_grid": 0,
+  "order_scope": "one stored random ordering per eligible population",
+  "group_count_designs": 13050
+}

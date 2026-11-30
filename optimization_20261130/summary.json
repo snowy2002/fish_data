@@ -1,0 +1,24 @@
+{
+  "N_min": 604,
+  "N_max": 94630,
+  "covered_sizes": 94027,
+  "total_sizes": 94027,
+  "seeds": [
+    20261130,
+    20261131,
+    20261132
+  ],
+  "prefix_events_per_seed": [
+    24889,
+    24889,
+    24889
+  ],
+  "nodes": 109,
+  "leaves": 55,
+  "unresolved": [],
+  "max_certified_scale_bound": 602.9977480700607,
+  "elapsed": 2.466235399246216,
+  "fixed_point_scale": 4294967296,
+  "arithmetic": "256-bit Arb coefficient enclosures; exact int64 weighted sums and inequalities with overflow checks",
+  "conclusion": "If all sizes covered, every prefix A_t<=603 for all feasible sizes and these three orders. Thus all parameter choices in either prefix version output<=603. Does not cover other orders or RB conditional algorithms."
+}

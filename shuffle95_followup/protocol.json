@@ -1,0 +1,18 @@
+{
+  "focal_shuffles_per_scope": 10000,
+  "new_partitions_per_eligible_group": 100,
+  "primary_order_event": "final quantile output minus full observed count >= 5",
+  "intervals": "central Clopper-Pearson, Bonferroni simultaneous 95% across the two primary proportions",
+  "permutation": "uniform Fisher-Yates via numpy PCG64DXSM, independently keyed by scope/group and replicate",
+  "numpy_version": "2.5.4",
+  "parameters": "retain both earlier C0=72 designs without fitting",
+  "median_design": "retain 341 blocks; for each budget-eligible input verify all feasible internal sizes, using full block frequency bounds",
+  "risk_budget": "count error <0.001 from prior proof; count all admissible caps from design budgets for the original and 100 new partitions",
+  "input_hashes": {
+    "/home/snowy/fish_data/gain5_20261130/fish_only.json": "63acb018ec4a4ca6728bde99465209230359f71f3b93a3ab7134240a65a280bc",
+    "/home/snowy/fish_data/gain5_20261130/winner.json": "67ab999e2c814c923d6f713c9764357e97c4b115cb7f6cfeec7e11acdfe74ff6",
+    "/home/snowy/fish_data/confidence95_followup/protocol.json": "247c93ea28d99b664bc5c930e625cfc71e747d5ba0c488af9ca618ddaa6695b8",
+    "/home/snowy/fish_data/confidence95_followup/group_budgets.csv": "ffa88d58993bdb2c03f5a39cd226ece2eaa1e5243d757b21c4a68a112a24a0ea"
+  },
+  "entropy_hex": "066db653fc89521f2c2e1dd1939a18bd8b31423037bcfeb90df18cb08137e222"
+}

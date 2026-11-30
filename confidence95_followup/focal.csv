@@ -1,0 +1,3 @@
+source,m,D,n,C0,epsilon,frozen_order_quantile,old_selector,selector_failure_upper,lifted_failure_upper,fixed_design_k,block_size_from_existing,largest_block_cap,min_full_budget_for_n_at_C70_epsilon_below_1,total_needed_same_parameters
+winner.json,2429,99,104,72,[0.546274143752960111 +/- 3.62e-19],104,99,[2.64159863586449776e-642 +/- 2.93e-660],65/196 + [2.64159863586e-642 +/- 4.50e-654],23,105,3,29670,55867
+fish_only.json,2428,98,103,72,[0.542172455330323828 +/- 4.29e-19],103,98,[1.17226440014765555e-634 +/- 5.55e-653],65/196 + [1.17226440015e-634 +/- 2.35e-646],23,105,3,29440,55844

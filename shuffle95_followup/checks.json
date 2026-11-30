@@ -1,0 +1,6 @@
+{
+  "quantile_rows": 20000,
+  "partition_rows": 1400,
+  "plus5_group_certificates": 14,
+  "largest_plus5_upper_ratio": 0.9965648459698133
+}

@@ -1,0 +1,13 @@
+{
+  "source": "/home/snowy/OSST/data/public_ecology/02_community_abundance/reef_life_survey/raw/NRMN_global_reef_fish_20261104.csv",
+  "survey_id": "912344510",
+  "all_survey_rows": 170,
+  "retained_rows": 170,
+  "count_sum": 2429,
+  "species": 99,
+  "taxonomy": {
+    "Actinopterygii": 2428,
+    "Reptilia": 1
+  },
+  "exact_counts_match": true
+}

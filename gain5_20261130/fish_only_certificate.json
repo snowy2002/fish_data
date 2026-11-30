@@ -1,0 +1,13 @@
+{
+  "id": "same_survey_Actinopterygii",
+  "version": "eq9",
+  "Q": 104,
+  "output": 103,
+  "D": 98,
+  "seed": 237392889746148594,
+  "prefix_events": 788,
+  "F_below": "[0.017802319939054931504282963812783596 +/- 3.38e-38]",
+  "F_at": "[1.0000000000000000000000000000000000 +/- 1e-39]",
+  "gamma_evaluations": 3,
+  "passed": true
+}

@@ -1,0 +1,56 @@
+{
+  "fish": {
+    "D": 98,
+    "m": 2428,
+    "n": 103,
+    "C0": 72,
+    "epsilon": 0.5421724553303239,
+    "shuffles": 10000,
+    "plus_five": 4878,
+    "proportion": 0.4878,
+    "simultaneous95": [
+      0.47655254711629685,
+      0.4990564913075876
+    ],
+    "gain_counts": [
+      1158,
+      701,
+      875,
+      1122,
+      1266,
+      4878
+    ],
+    "mean_gain": 3.5271,
+    "empirical_lower_5th_output": 98,
+    "median_output": 102.0,
+    "prefix_outputs_certified": 10000,
+    "original_selector_output": 98
+  },
+  "all": {
+    "D": 99,
+    "m": 2429,
+    "n": 104,
+    "C0": 72,
+    "epsilon": 0.5462741437529601,
+    "shuffles": 10000,
+    "plus_five": 5278,
+    "proportion": 0.5278,
+    "simultaneous95": [
+      0.5165517249206253,
+      0.539027679172007
+    ],
+    "gain_counts": [
+      999,
+      626,
+      858,
+      1036,
+      1203,
+      5278
+    ],
+    "mean_gain": 3.6652,
+    "empirical_lower_5th_output": 99,
+    "median_output": 104.0,
+    "prefix_outputs_certified": 10000,
+    "original_selector_output": 99
+  }
+}

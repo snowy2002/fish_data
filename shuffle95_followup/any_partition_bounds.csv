@@ -1,0 +1,15 @@
+id,D,block_size,max_N,all_partitions_no_gain,all_partitions_no_plus5
+survey_f95c8b7f2f50,22,2413,220,True,True
+survey_21679126cd91,26,4995,517,True,True
+region_year_c00c114d1811,53,1343,109,True,True
+region_year_9b4ca6e3e77a,68,1022,78,True,True
+region_year_c14ce9264ff7,35,2423,221,True,True
+region_year_a570a0fd54d4,73,5167,537,True,True
+midfish_7f62e037bd,82,1729,148,True,True
+midfish_7a65f94ee0,56,1685,143,False,True
+midfish_9d79d44ea8,80,1601,135,True,True
+midfish_19942ea062,60,1556,130,True,True
+midfish_a7f8e3dd98,81,1482,123,True,True
+midfish_210c4d1d48,76,1389,113,True,True
+ltrm_41a395195f,39,884,65,True,True
+ltrm_de9325ce75,40,851,62,True,True
