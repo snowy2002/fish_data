@@ -1,0 +1,40 @@
+{
+  "key": "india_Potato_Patch_2016",
+  "old": {
+    "n": 49,
+    "C0": 74.192058877,
+    "eta": 0.5,
+    "epsilon": 0.7268079879807652,
+    "N": 49,
+    "mu": 951.0305719440508,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 49,
+    "C0": 74.192058877,
+    "eta": 0.5,
+    "epsilon": 0.7268079879807652,
+    "N": 49,
+    "mu": 951.0305719440508,
+    "version": "lifted"
+  },
+  "m": 1023,
+  "D": 48,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 2179,
+  "fine": 969,
+  "unique_settings": 2631,
+  "n_sizes": 30,
+  "inner_sizes": 30,
+  "possible_inner_sizes": 30,
+  "max_inner": 78,
+  "lifted_settings": 102,
+  "Cmin": 70.0,
+  "Cmax": 102.07908001057,
+  "eps_min": 0.6854066310809128,
+  "eps_max": 0.9999999636616256,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

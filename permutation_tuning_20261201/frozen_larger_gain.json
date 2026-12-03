@@ -1,0 +1,25 @@
+{
+  "confirmed": [
+    {
+      "label": "larger_RAJA21_gain",
+      "scope": "site_year_b3ff8d38fb90cb7f",
+      "design": {
+        "n": 156,
+        "C0": 70.15,
+        "eta": 0.5,
+        "epsilon": 0.09166490983340009,
+        "N": 156,
+        "mu": 19411.76518478261,
+        "version": "lifted",
+        "within_certified_cap": true,
+        "hits": 1008,
+        "repeats": 1024,
+        "rate": 0.984375
+      },
+      "gain_needed": 2
+    }
+  ],
+  "repeats": 6000,
+  "one_sided_alpha": 0.001,
+  "criterion": "returned estimate reaches the chosen cap"
+}

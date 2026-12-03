@@ -1,0 +1,40 @@
+{
+  "key": "sabor_M09_2016",
+  "old": {
+    "n": 6,
+    "C0": 80.675890543,
+    "eta": 0.5,
+    "epsilon": 0.9993498266224603,
+    "N": 6,
+    "mu": 148.40355193995222,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 80.675890543,
+    "eta": 0.5,
+    "epsilon": 0.9993498266224603,
+    "N": 6,
+    "mu": 148.40355193995222,
+    "version": "lifted"
+  },
+  "m": 174,
+  "D": 5,
+  "family": "Baixo Sabor",
+  "legacy_trials": 11,
+  "coarse": 120,
+  "fine": 223,
+  "unique_settings": 223,
+  "n_sizes": 2,
+  "inner_sizes": 2,
+  "possible_inner_sizes": 2,
+  "max_inner": 7,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 80.7282686899,
+  "eps_min": 0.8646141811972222,
+  "eps_max": 0.9999995593273221,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

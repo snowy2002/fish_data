@@ -1,0 +1,40 @@
+{
+  "key": "sabor_S20_2012",
+  "old": {
+    "n": 5,
+    "C0": 80.421626297,
+    "eta": 0.5,
+    "epsilon": 0.6803426248719785,
+    "N": 5,
+    "mu": 194.34972913601786,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 5,
+    "C0": 80.421626297,
+    "eta": 0.5,
+    "epsilon": 0.6803426248719785,
+    "N": 5,
+    "mu": 194.34972913601786,
+    "version": "lifted"
+  },
+  "m": 227,
+  "D": 4,
+  "family": "Baixo Sabor",
+  "legacy_trials": 30,
+  "coarse": 500,
+  "fine": 833,
+  "unique_settings": 878,
+  "n_sizes": 7,
+  "inner_sizes": 7,
+  "possible_inner_sizes": 7,
+  "max_inner": 11,
+  "lifted_settings": 40,
+  "Cmin": 70.0,
+  "Cmax": 118.20722151345,
+  "eps_min": 0.5908748831458703,
+  "eps_max": 0.9999999828576318,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

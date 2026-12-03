@@ -1,0 +1,40 @@
+{
+  "key": "riv_AUS_G198_2005",
+  "old": {
+    "n": 10,
+    "C0": 80.0,
+    "eta": 0.5,
+    "epsilon": 0.14811035478525897,
+    "N": 10,
+    "mu": 1410.7470345312502,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 10,
+    "C0": 96.16744971352,
+    "eta": 0.5,
+    "epsilon": 0.17804243869828748,
+    "N": 10,
+    "mu": 1173.5754987649764,
+    "version": "lifted"
+  },
+  "m": 1636,
+  "D": 9,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 4098,
+  "fine": 1380,
+  "unique_settings": 4961,
+  "n_sizes": 49,
+  "inner_sizes": 49,
+  "possible_inner_sizes": 129,
+  "max_inner": 138,
+  "lifted_settings": 1243,
+  "Cmin": 70.0,
+  "Cmax": 512.64852902642,
+  "eps_min": 0.12955704522703726,
+  "eps_max": 0.9999999618571285,
+  "refine_hits": 30,
+  "old_on_refine": 8,
+  "refine_draws": 448
+}

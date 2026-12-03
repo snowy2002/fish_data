@@ -1,0 +1,40 @@
+{
+  "key": "india_Black_Tangs_2011",
+  "old": {
+    "n": 83,
+    "C0": 80.0,
+    "eta": 0.5,
+    "epsilon": 0.6889819322326742,
+    "N": 83,
+    "mu": 1534.0957510937499,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 83,
+    "C0": 75.70669497086,
+    "eta": 0.5,
+    "epsilon": 0.6520068122996601,
+    "N": 83,
+    "mu": 1621.093882578531,
+    "version": "lifted"
+  },
+  "m": 1779,
+  "D": 82,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 5393,
+  "fine": 1380,
+  "unique_settings": 6256,
+  "n_sizes": 71,
+  "inner_sizes": 71,
+  "possible_inner_sizes": 71,
+  "max_inner": 153,
+  "lifted_settings": 358,
+  "Cmin": 70.0,
+  "Cmax": 116.1131328663,
+  "eps_min": 0.6026901835372758,
+  "eps_max": 0.9999999830827634,
+  "refine_hits": 24,
+  "old_on_refine": 21,
+  "refine_draws": 448
+}

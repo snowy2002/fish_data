@@ -1,0 +1,40 @@
+{
+  "key": "india_all_sites_2017",
+  "old": {
+    "n": 136,
+    "C0": 75.0,
+    "eta": 0.5,
+    "epsilon": 0.4793979076692243,
+    "N": 136,
+    "mu": 3310.9210745,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 136,
+    "C0": 73.44275953079,
+    "eta": 0.5,
+    "epsilon": 0.4694440700335294,
+    "N": 136,
+    "mu": 3381.124050538913,
+    "version": "lifted"
+  },
+  "m": 3599,
+  "D": 135,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 4771,
+  "fine": 1361,
+  "unique_settings": 5271,
+  "n_sizes": 58,
+  "inner_sizes": 58,
+  "possible_inner_sizes": 218,
+  "max_inner": 353,
+  "lifted_settings": 484,
+  "Cmin": 70.0,
+  "Cmax": 155.54724393007,
+  "eps_min": 0.44737620527186356,
+  "eps_max": 0.9999999990213655,
+  "refine_hits": 75,
+  "old_on_refine": 49,
+  "refine_draws": 448
+}

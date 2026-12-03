@@ -1,0 +1,40 @@
+{
+  "key": "sbc_SCTW_NA_2013",
+  "old": {
+    "n": 20,
+    "C0": 77.396157051,
+    "eta": 0.5,
+    "epsilon": 0.955349218927814,
+    "N": 20,
+    "mu": 361.5430736962987,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 20,
+    "C0": 77.396157051,
+    "eta": 0.5,
+    "epsilon": 0.955349218927814,
+    "N": 20,
+    "mu": 361.5430736962987,
+    "version": "lifted"
+  },
+  "m": 406,
+  "D": 19,
+  "family": "SBC LTER",
+  "legacy_trials": 19,
+  "coarse": 301,
+  "fine": 753,
+  "unique_settings": 753,
+  "n_sizes": 5,
+  "inner_sizes": 5,
+  "possible_inner_sizes": 5,
+  "max_inner": 24,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 81.01336084952,
+  "eps_min": 0.8629903329474305,
+  "eps_max": 0.9999999039676942,
+  "refine_hits": 120,
+  "old_on_refine": 120,
+  "refine_draws": 448
+}

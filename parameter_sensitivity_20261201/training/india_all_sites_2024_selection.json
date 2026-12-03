@@ -1,0 +1,40 @@
+{
+  "key": "india_all_sites_2024",
+  "old": {
+    "n": 168,
+    "C0": 71.056165227,
+    "eta": 0.5,
+    "epsilon": 0.3095845024848625,
+    "N": 168,
+    "mu": 6114.85307642804,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 168,
+    "C0": 71.056165227,
+    "eta": 0.5,
+    "epsilon": 0.3095845024848625,
+    "N": 168,
+    "mu": 6114.85307642804,
+    "version": "lifted"
+  },
+  "m": 6297,
+  "D": 167,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 5084,
+  "fine": 951,
+  "unique_settings": 5518,
+  "n_sizes": 61,
+  "inner_sizes": 61,
+  "possible_inner_sizes": 509,
+  "max_inner": 676,
+  "lifted_settings": 540,
+  "Cmin": 70.0,
+  "Cmax": 228.52089431914,
+  "eps_min": 0.30495889905416695,
+  "eps_max": 0.9999999979996201,
+  "refine_hits": 79,
+  "old_on_refine": 79,
+  "refine_draws": 448
+}

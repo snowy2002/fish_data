@@ -1,0 +1,40 @@
+{
+  "key": "ltrm_de9325ce75",
+  "old": {
+    "n": 41,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.00209804178965527,
+    "N": 41,
+    "mu": 286093.60842446424,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 41,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.00209804178965527,
+    "N": 41,
+    "mu": 286093.60842446424,
+    "version": "lifted"
+  },
+  "m": 290214,
+  "D": 40,
+  "family": "ltrm",
+  "legacy_trials": 24,
+  "coarse": 4898,
+  "fine": 675,
+  "unique_settings": 5135,
+  "n_sizes": 68,
+  "inner_sizes": 68,
+  "possible_inner_sizes": 48872,
+  "max_inner": 48912,
+  "lifted_settings": 678,
+  "Cmin": 70.0,
+  "Cmax": 29628.01131564675,
+  "eps_min": 0.0020980382473019987,
+  "eps_max": 0.999999999882082,
+  "refine_hits": 389,
+  "old_on_refine": 389,
+  "refine_draws": 448
+}

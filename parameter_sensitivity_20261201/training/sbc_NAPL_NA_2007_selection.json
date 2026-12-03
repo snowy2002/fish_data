@@ -1,0 +1,40 @@
+{
+  "key": "sbc_NAPL_NA_2007",
+  "old": {
+    "n": 20,
+    "C0": 76.863907012,
+    "eta": 0.5,
+    "epsilon": 0.8372796859099414,
+    "N": 20,
+    "mu": 412.52630259283706,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 20,
+    "C0": 76.863907012,
+    "eta": 0.5,
+    "epsilon": 0.8372796859099414,
+    "N": 20,
+    "mu": 412.52630259283706,
+    "version": "lifted"
+  },
+  "m": 460,
+  "D": 19,
+  "family": "SBC LTER",
+  "legacy_trials": 29,
+  "coarse": 610,
+  "fine": 895,
+  "unique_settings": 1059,
+  "n_sizes": 9,
+  "inner_sizes": 9,
+  "possible_inner_sizes": 9,
+  "max_inner": 28,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 91.80173020454,
+  "eps_min": 0.761682772123167,
+  "eps_max": 0.9999998353379448,
+  "refine_hits": 120,
+  "old_on_refine": 120,
+  "refine_draws": 448
+}

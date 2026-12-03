@@ -1,0 +1,40 @@
+{
+  "key": "riv_BEL_G7747_2005",
+  "old": {
+    "n": 4,
+    "C0": 75.998636666,
+    "eta": 0.5,
+    "epsilon": 0.22174393232706677,
+    "N": 4,
+    "mu": 521.6423178974715,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 4,
+    "C0": 75.998636666,
+    "eta": 0.5,
+    "epsilon": 0.22174393232706677,
+    "N": 4,
+    "mu": 521.6423178974715,
+    "version": "lifted"
+  },
+  "m": 575,
+  "D": 3,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 2779,
+  "fine": 969,
+  "unique_settings": 3231,
+  "n_sizes": 35,
+  "inner_sizes": 35,
+  "possible_inner_sizes": 35,
+  "max_inner": 38,
+  "lifted_settings": 391,
+  "Cmin": 70.0,
+  "Cmax": 342.73072270841,
+  "eps_min": 0.204064040672957,
+  "eps_max": 0.9999999752043028,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

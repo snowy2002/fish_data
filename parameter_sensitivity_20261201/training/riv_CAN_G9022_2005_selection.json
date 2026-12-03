@@ -1,0 +1,40 @@
+{
+  "key": "riv_CAN_G9022_2005",
+  "old": {
+    "n": 6,
+    "C0": 74.631661477,
+    "eta": 0.5,
+    "epsilon": 0.18362569533322828,
+    "N": 6,
+    "mu": 807.65964497623,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 74.631661477,
+    "eta": 0.5,
+    "epsilon": 0.18362569533322828,
+    "N": 6,
+    "mu": 807.65964497623,
+    "version": "lifted"
+  },
+  "m": 874,
+  "D": 5,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 4747,
+  "fine": 969,
+  "unique_settings": 5199,
+  "n_sizes": 59,
+  "inner_sizes": 59,
+  "possible_inner_sizes": 59,
+  "max_inner": 64,
+  "lifted_settings": 614,
+  "Cmin": 70.0,
+  "Cmax": 406.43278370371,
+  "eps_min": 0.17213142737793669,
+  "eps_max": 0.9999999359842724,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

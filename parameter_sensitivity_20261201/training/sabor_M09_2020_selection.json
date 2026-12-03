@@ -1,0 +1,40 @@
+{
+  "key": "sabor_M09_2020",
+  "old": {
+    "n": 6,
+    "C0": 80.39486358,
+    "eta": 0.5,
+    "epsilon": 0.7594866670243138,
+    "N": 6,
+    "mu": 195.27276822701708,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 80.39486358,
+    "eta": 0.5,
+    "epsilon": 0.7594866670243138,
+    "N": 6,
+    "mu": 195.27276822701708,
+    "version": "lifted"
+  },
+  "m": 228,
+  "D": 5,
+  "family": "Baixo Sabor",
+  "legacy_trials": 27,
+  "coarse": 419,
+  "fine": 762,
+  "unique_settings": 762,
+  "n_sizes": 6,
+  "inner_sizes": 6,
+  "possible_inner_sizes": 6,
+  "max_inner": 11,
+  "lifted_settings": 18,
+  "Cmin": 70.0,
+  "Cmax": 105.85392690182,
+  "eps_min": 0.6598371382820908,
+  "eps_max": 0.999999939073261,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

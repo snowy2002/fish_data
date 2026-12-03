@@ -1,0 +1,44 @@
+{
+  "family_error": "1/100",
+  "families": [
+    "individual surveys",
+    "program/ecoregion/year"
+  ],
+  "allocation": "1/200 per family; equal allocation to all metadata frames and both taxonomic scopes",
+  "scopes": [
+    "all valid binomials",
+    "Actinopterygii only"
+  ],
+  "search": "Use only caps at or below the exact support lower bound and report a saturated cap. Every admissible parameter/order choice is protected by that single bound. For a general input retain n=1 as fallback when feasible, otherwise abstain.",
+  "constants": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    76,
+    80,
+    85,
+    90
+  ],
+  "search_order_limit": 192,
+  "refinement": "For an unrealized certified cap, screen exact hypergeometric prefixes at the Poisson mean, complete eligible permutations and rerun the full formula.",
+  "prefix_batch_size": 512,
+  "prefix_rounds": 120,
+  "prefix_constants": [
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    73,
+    75,
+    77
+  ],
+  "diagnostic_order_count": 100,
+  "seed_method": "archived example, then SHA-256 derived PCG64",
+  "epsilon_rule": "C0*n/((m-1/2)*(1+ln(n)))",
+  "model": "Fixed sampling frames and sizes; within each scope sightings iid from one distribution. Dependence between overlapping frames is allowed. Design is retrospective."
+}

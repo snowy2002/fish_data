@@ -1,0 +1,40 @@
+{
+  "key": "india_Potato_Patch_2026",
+  "old": {
+    "n": 85,
+    "C0": 73.85581338,
+    "eta": 0.5,
+    "epsilon": 0.9904980181824131,
+    "N": 85,
+    "mu": 1088.036317791887,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 85,
+    "C0": 73.85581338,
+    "eta": 0.5,
+    "epsilon": 0.9904980181824131,
+    "N": 85,
+    "mu": 1088.036317791887,
+    "version": "lifted"
+  },
+  "m": 1165,
+  "D": 84,
+  "family": "Lakshadweep",
+  "legacy_trials": 14,
+  "coarse": 391,
+  "fine": 748,
+  "unique_settings": 798,
+  "n_sizes": 7,
+  "inner_sizes": 7,
+  "possible_inner_sizes": 7,
+  "max_inner": 91,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 74.56427627027,
+  "eps_min": 0.9383845381085758,
+  "eps_max": 0.9999999218844623,
+  "refine_hits": 44,
+  "old_on_refine": 44,
+  "refine_draws": 448
+}

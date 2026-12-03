@@ -1,0 +1,84 @@
+{
+  "exact_null": {
+    "conditional_tail_exact_comparisons": 7348,
+    "exact_unconditional_calibrations": 240,
+    "recurrence_cells": 20000,
+    "maximum_unconditional_error_by_level": {
+      "1/100": 0.00240325927734375,
+      "1/5": 0.13698577880859375,
+      "1/2": 0.48
+    }
+  },
+  "winners": {
+    "workbook_2013": {
+      "Q": 604,
+      "cap": 604,
+      "output": 604,
+      "C0": 72,
+      "N": 604,
+      "epsilon": "[0.011205910283199359557 +/- 6.20e-23]",
+      "prefix_segments": 16481,
+      "cdf_Q_minus_1_upper": "[8.70799556700117803881394e-6 +/- 4.62e-30]",
+      "cdf_Q_lower": "[1.00000000000000000000000 +/- 3e-29]",
+      "precision_bits": 384,
+      "two_quantile_candidates_coincide": true
+    },
+    "raja3_fish": {
+      "Q": 102,
+      "cap": 101,
+      "output": 101,
+      "C0": 72,
+      "N": 101,
+      "epsilon": "[0.53350138315323150980 +/- 4.72e-21]",
+      "prefix_segments": 789,
+      "cdf_Q_minus_1_upper": "[0.0177958640656048843972550 +/- 3.59e-26]",
+      "cdf_Q_lower": "[1.00000000000000000000000 +/- 3e-29]",
+      "precision_bits": 384,
+      "two_quantile_candidates_coincide": true
+    }
+  },
+  "paper_median_workbook": {
+    "seed": 11189763163338334849,
+    "n": 604,
+    "C0": 72,
+    "blocks": 47,
+    "per_block": 11152,
+    "epsilon": 0.5267380760617479,
+    "remainder_seen_by_full_count": 37,
+    "minimum_block_output": 325,
+    "maximum_block_output": 366,
+    "median": 341,
+    "reported": 603,
+    "pointwise_failure_upper": 0.008749365205936416
+  },
+  "fresh_order_witnesses": {
+    "workbook_2013": {
+      "seed": 11683762966291433880,
+      "Q": 604,
+      "cap": 604,
+      "output": 604,
+      "C0": 72,
+      "N": 604,
+      "epsilon": "[0.011205910283199359557 +/- 6.20e-23]",
+      "prefix_segments": 16481,
+      "cdf_Q_minus_1_upper": "[1.20232249852044188886094e-7 +/- 4.21e-31]",
+      "cdf_Q_lower": "[1.00000000000000000000000 +/- 3e-29]",
+      "precision_bits": 384,
+      "two_quantile_candidates_coincide": true
+    },
+    "raja3_fish": {
+      "seed": 8154219896645084514,
+      "Q": 102,
+      "cap": 101,
+      "output": 101,
+      "C0": 72,
+      "N": 101,
+      "epsilon": "[0.53350138315323150980 +/- 4.72e-21]",
+      "prefix_segments": 789,
+      "cdf_Q_minus_1_upper": "[0.0177950044164829991295561 +/- 4.14e-26]",
+      "cdf_Q_lower": "[1.00000000000000000000000 +/- 3e-29]",
+      "precision_bits": 384,
+      "two_quantile_candidates_coincide": true
+    }
+  }
+}

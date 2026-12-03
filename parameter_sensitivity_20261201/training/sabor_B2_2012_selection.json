@@ -1,0 +1,40 @@
+{
+  "key": "sabor_B2_2012",
+  "old": {
+    "n": 6,
+    "C0": 82.050612334,
+    "eta": 0.5,
+    "epsilon": 0.9991032444269605,
+    "N": 6,
+    "mu": 148.44017845864428,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 82.050612334,
+    "eta": 0.5,
+    "epsilon": 0.9991032444269605,
+    "N": 6,
+    "mu": 148.44017845864428,
+    "version": "lifted"
+  },
+  "m": 177,
+  "D": 5,
+  "family": "Baixo Sabor",
+  "legacy_trials": 12,
+  "coarse": 125,
+  "fine": 228,
+  "unique_settings": 228,
+  "n_sizes": 2,
+  "inner_sizes": 2,
+  "possible_inner_sizes": 2,
+  "max_inner": 7,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 82.12413449981,
+  "eps_min": 0.8499597035498119,
+  "eps_max": 0.9999993973048572,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

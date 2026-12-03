@@ -1,0 +1,40 @@
+{
+  "key": "india_Black_Tangs_2014",
+  "old": {
+    "n": 66,
+    "C0": 80.0,
+    "eta": 0.5,
+    "epsilon": 0.7348564263266708,
+    "N": 66,
+    "mu": 1194.23984671875,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 66,
+    "C0": 77.41897968541,
+    "eta": 0.5,
+    "epsilon": 0.7111479342684689,
+    "N": 66,
+    "mu": 1234.0538215011488,
+    "version": "lifted"
+  },
+  "m": 1385,
+  "D": 65,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 3580,
+  "fine": 817,
+  "unique_settings": 3880,
+  "n_sizes": 48,
+  "inner_sizes": 48,
+  "possible_inner_sizes": 48,
+  "max_inner": 113,
+  "lifted_settings": 203,
+  "Cmin": 70.0,
+  "Cmax": 108.86455700275,
+  "eps_min": 0.6427677024177383,
+  "eps_max": 0.9999999717210378,
+  "refine_hits": 17,
+  "old_on_refine": 15,
+  "refine_draws": 448
+}

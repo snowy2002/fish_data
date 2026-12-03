@@ -1,0 +1,40 @@
+{
+  "key": "india_Potato_Patch_2022",
+  "old": {
+    "n": 74,
+    "C0": 75.0,
+    "eta": 0.5,
+    "epsilon": 0.67529348111163,
+    "N": 74,
+    "mu": 1425.6696415000001,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 75,
+    "C0": 76.43687054343,
+    "eta": 0.5,
+    "epsilon": 0.6957705671179947,
+    "N": 75,
+    "mu": 1398.8697123824174,
+    "version": "lifted"
+  },
+  "m": 1550,
+  "D": 73,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 4219,
+  "fine": 1380,
+  "unique_settings": 5082,
+  "n_sizes": 56,
+  "inner_sizes": 56,
+  "possible_inner_sizes": 56,
+  "max_inner": 129,
+  "lifted_settings": 252,
+  "Cmin": 70.0,
+  "Cmax": 111.06256978099,
+  "eps_min": 0.6300710515882616,
+  "eps_max": 0.999999941967497,
+  "refine_hits": 55,
+  "old_on_refine": 46,
+  "refine_draws": 448
+}

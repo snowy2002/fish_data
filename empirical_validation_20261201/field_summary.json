@@ -1,0 +1,96 @@
+{
+  "stations": 499,
+  "correct": 499,
+  "strict_gain": 116,
+  "joint": 116,
+  "joint_fraction": 0.23246492985971945,
+  "n": 103,
+  "m": 2428,
+  "C0": 72,
+  "epsilon": 0.5421724553303239,
+  "schedule": "RLS only; one earliest budget-eligible same-day visit per country/site; first two sorted survey IDs. Excludes focal RAJA3. Local registry contains groups originally screened for >=20 taxa.",
+  "reference": "subsample of first survey plus whole second survey; omitted first-survey sightings do not enter reference",
+  "matched_designs": [
+    {
+      "stations": 499,
+      "correct": 499,
+      "strict_gain": 116,
+      "joint": 116,
+      "m": 2428,
+      "n": 103,
+      "C0": 72,
+      "epsilon": 0.5421724553303239,
+      "kernel_audit": {
+        "last_exact_r": 58,
+        "tail_score_error_bound": 2.9056207529460215e-10,
+        "paper_uniform_lower_bound": 0.6904923092823172,
+        "max_reference_pmf_difference": 2.220446049250313e-16
+      }
+    },
+    {
+      "stations": 64,
+      "correct": 64,
+      "strict_gain": 1,
+      "joint": 1,
+      "m": 8192,
+      "n": 640,
+      "C0": 70,
+      "epsilon": 0.7329768990661711,
+      "kernel_audit": {
+        "last_exact_r": 63,
+        "tail_score_error_bound": 4.1819379757613783e-10,
+        "paper_uniform_lower_bound": 0.663666923590779,
+        "max_reference_pmf_difference": 4.440892098500626e-16
+      }
+    },
+    {
+      "stations": 16,
+      "correct": 16,
+      "strict_gain": 0,
+      "joint": 0,
+      "m": 16384,
+      "n": 640,
+      "C0": 70,
+      "epsilon": 0.36647726485186566,
+      "kernel_audit": {
+        "last_exact_r": 61,
+        "tail_score_error_bound": 3.818320894930103e-10,
+        "paper_uniform_lower_bound": 0.6855405133576462,
+        "max_reference_pmf_difference": 2.220446049250313e-16
+      }
+    },
+    {
+      "stations": 4,
+      "correct": 4,
+      "strict_gain": 0,
+      "joint": 0,
+      "m": 32768,
+      "n": 448,
+      "C0": 70,
+      "epsilon": 0.13470425134884478,
+      "kernel_audit": {
+        "last_exact_r": 58,
+        "tail_score_error_bound": 7.798397444340283e-11,
+        "paper_uniform_lower_bound": 0.6945275639656442,
+        "max_reference_pmf_difference": 2.7755575615628914e-16
+      }
+    }
+  ],
+  "workbook_excluded": {
+    "Aipysurus laevis": 29,
+    "Chelonia mydas": 16,
+    "Emydocephalus annulatus": 10,
+    "Aipysurus duboisii": 4
+  },
+  "taxonomy_lookup_source": "/home/snowy/OSST/data/public_ecology/02_community_abundance/reef_life_survey/raw/NRMN_global_reef_fish_20261104.csv",
+  "taxonomy_source_sha256": "f85c295115bba0da4fe65a3222dc84d843a6a15a1fca3aacabe649fe9e481a72",
+  "focal": {
+    "first": "912344510",
+    "second": "912344512",
+    "first_D": 98,
+    "second_D": 108,
+    "newly_documented": 67,
+    "pooled_fish_species": 165,
+    "first_rb_mean": 103
+  }
+}

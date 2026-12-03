@@ -1,0 +1,40 @@
+{
+  "key": "sabor_Ang4_2017",
+  "old": {
+    "n": 7,
+    "C0": 81.287948393,
+    "eta": 0.5,
+    "epsilon": 0.9779971879662099,
+    "N": 7,
+    "mu": 167.66002318830357,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 7,
+    "C0": 81.287948393,
+    "eta": 0.5,
+    "epsilon": 0.9779971879662099,
+    "N": 7,
+    "mu": 167.66002318830357,
+    "version": "lifted"
+  },
+  "m": 198,
+  "D": 6,
+  "family": "Baixo Sabor",
+  "legacy_trials": 13,
+  "coarse": 176,
+  "fine": 393,
+  "unique_settings": 393,
+  "n_sizes": 3,
+  "inner_sizes": 3,
+  "possible_inner_sizes": 3,
+  "max_inner": 9,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 83.11661769888,
+  "eps_min": 0.8400627029367608,
+  "eps_max": 0.9999999518131506,
+  "refine_hits": 239,
+  "old_on_refine": 239,
+  "refine_draws": 448
+}

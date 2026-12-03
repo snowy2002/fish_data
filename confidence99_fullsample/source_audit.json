@@ -1,0 +1,134 @@
+{
+  "raw_sha256": "f85c295115bba0da4fe65a3222dc84d843a6a15a1fca3aacabe649fe9e481a72",
+  "workbook_sha256": "b19d455ced2c57476c9f99c3d36e1e60168e852bb53ed5af553674b36bf17e00",
+  "raw_file": "/home/snowy/OSST/data/public_ecology/02_community_abundance/reef_life_survey/raw/NRMN_global_reef_fish_20261104.csv",
+  "workbook": "/home/snowy/fish_data/NRMN_2013_礁鱼物种分布.xlsx",
+  "roster_before_species_filter": {
+    "surveys": 36389,
+    "region_years": 563
+  },
+  "observed_species_by_source_class": {
+    "workbook_2013": {
+      "Actinopterygii": 589,
+      "Elasmobranchii": 9,
+      "Reptilia": 4,
+      "Teleostei": 1
+    },
+    "raja3_fish": {
+      "Actinopterygii": 98
+    }
+  },
+  "confirmation": {
+    "workbook_2013": {
+      "comparison_period": "2015",
+      "other_surveys": 18,
+      "survey_ids": [
+        "912344898",
+        "912344899",
+        "912344900",
+        "912344901",
+        "912344902",
+        "912344943",
+        "912344944",
+        "912344945",
+        "912344946",
+        "912344947",
+        "912344948",
+        "912344949",
+        "912344963",
+        "912344964",
+        "912344965",
+        "912344966",
+        "912344967",
+        "912344968"
+      ],
+      "date_range": [
+        "2015-07-28",
+        "2015-07-30"
+      ],
+      "original_depths_m": [
+        "0.1",
+        "0.3",
+        "1",
+        "1.5",
+        "10",
+        "11",
+        "11.5",
+        "12",
+        "13",
+        "13.5",
+        "14",
+        "15",
+        "16",
+        "16.5",
+        "17",
+        "18",
+        "19",
+        "2",
+        "2.1",
+        "2.5",
+        "22",
+        "25",
+        "3",
+        "3.1",
+        "3.5",
+        "4",
+        "4.1",
+        "4.2",
+        "4.5",
+        "4.6",
+        "5",
+        "5.5",
+        "6",
+        "6.5",
+        "7",
+        "7.1",
+        "7.5",
+        "8",
+        "9"
+      ],
+      "comparison_depths_m": [
+        "1",
+        "1.1",
+        "1.3",
+        "1.7",
+        "1.8",
+        "2",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.7",
+        "3",
+        "3.4",
+        "4.4"
+      ],
+      "later_individuals": 20231,
+      "later_distinct": 175,
+      "shared_with_original": 166,
+      "new_in_followup": 9,
+      "union_distinct": 612
+    },
+    "raja3_fish": {
+      "comparison_period": "2014-08-25",
+      "other_surveys": 1,
+      "survey_ids": [
+        "912344512"
+      ],
+      "date_range": [
+        "2014-08-25",
+        "2014-08-25"
+      ],
+      "original_depths_m": [
+        "15"
+      ],
+      "comparison_depths_m": [
+        "5"
+      ],
+      "later_individuals": 8753,
+      "later_distinct": 108,
+      "shared_with_original": 41,
+      "new_in_followup": 67,
+      "union_distinct": 165
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "key": "india_The_Groove_2014",
+  "old": {
+    "n": 51,
+    "C0": 73.257389857,
+    "eta": 0.5,
+    "epsilon": 0.5035257805156785,
+    "N": 51,
+    "mu": 1417.194100692896,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 51,
+    "C0": 73.257389857,
+    "eta": 0.5,
+    "epsilon": 0.5035257805156785,
+    "N": 51,
+    "mu": 1417.194100692896,
+    "version": "lifted"
+  },
+  "m": 1505,
+  "D": 50,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 3644,
+  "fine": 969,
+  "unique_settings": 4096,
+  "n_sizes": 45,
+  "inner_sizes": 45,
+  "possible_inner_sizes": 75,
+  "max_inner": 125,
+  "lifted_settings": 377,
+  "Cmin": 70.0,
+  "Cmax": 145.48852873208,
+  "eps_min": 0.4809770041074293,
+  "eps_max": 0.9999999753612154,
+  "refine_hits": 127,
+  "old_on_refine": 127,
+  "refine_draws": 448
+}

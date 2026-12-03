@@ -1,0 +1,40 @@
+{
+  "key": "india_Black_Tangs_2016",
+  "old": {
+    "n": 57,
+    "C0": 73.685016446,
+    "eta": 0.5,
+    "epsilon": 0.667071076544513,
+    "N": 57,
+    "mu": 1169.224606207941,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 57,
+    "C0": 89.35217111087,
+    "eta": 0.5,
+    "epsilon": 0.8089059601173939,
+    "N": 57,
+    "mu": 964.2108665786972,
+    "version": "lifted"
+  },
+  "m": 1249,
+  "D": 56,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 3271,
+  "fine": 1380,
+  "unique_settings": 4134,
+  "n_sizes": 44,
+  "inner_sizes": 44,
+  "possible_inner_sizes": 44,
+  "max_inner": 100,
+  "lifted_settings": 191,
+  "Cmin": 70.0,
+  "Cmax": 110.46026730187,
+  "eps_min": 0.633457356802322,
+  "eps_max": 0.9999999987750965,
+  "refine_hits": 10,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

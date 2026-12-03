@@ -1,0 +1,40 @@
+{
+  "key": "riv_GBR_G3320_2005",
+  "old": {
+    "n": 15,
+    "C0": 75.534703122,
+    "eta": 0.5,
+    "epsilon": 0.46614334090095744,
+    "N": 15,
+    "mu": 598.8454497456734,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 15,
+    "C0": 75.534703122,
+    "eta": 0.5,
+    "epsilon": 0.46614334090095744,
+    "N": 15,
+    "mu": 598.8454497456734,
+    "version": "lifted"
+  },
+  "m": 656,
+  "D": 14,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 2400,
+  "fine": 969,
+  "unique_settings": 2852,
+  "n_sizes": 31,
+  "inner_sizes": 31,
+  "possible_inner_sizes": 31,
+  "max_inner": 45,
+  "lifted_settings": 251,
+  "Cmin": 70.0,
+  "Cmax": 162.04141238985,
+  "eps_min": 0.4316583683021513,
+  "eps_max": 0.9999999899447776,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

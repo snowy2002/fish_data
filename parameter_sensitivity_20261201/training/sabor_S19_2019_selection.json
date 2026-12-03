@@ -1,0 +1,40 @@
+{
+  "key": "sabor_S19_2019",
+  "old": {
+    "n": 6,
+    "C0": 79.849012932,
+    "eta": 0.5,
+    "epsilon": 0.6878159687541662,
+    "N": 6,
+    "mu": 215.62026855813707,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 79.849012932,
+    "eta": 0.5,
+    "epsilon": 0.6878159687541662,
+    "N": 6,
+    "mu": 215.62026855813707,
+    "version": "lifted"
+  },
+  "m": 250,
+  "D": 5,
+  "family": "Baixo Sabor",
+  "legacy_trials": 31,
+  "coarse": 516,
+  "fine": 864,
+  "unique_settings": 918,
+  "n_sizes": 7,
+  "inner_sizes": 7,
+  "possible_inner_sizes": 7,
+  "max_inner": 12,
+  "lifted_settings": 41,
+  "Cmin": 70.0,
+  "Cmax": 116.09034813761,
+  "eps_min": 0.6017714701132667,
+  "eps_max": 0.9999996415782335,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

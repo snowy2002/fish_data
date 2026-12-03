@@ -1,0 +1,40 @@
+{
+  "key": "india_Japanese_Garden_2016",
+  "old": {
+    "n": 66,
+    "C0": 85.0,
+    "eta": 0.5,
+    "epsilon": 0.9912854354790055,
+    "N": 66,
+    "mu": 885.3099163235294,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 66,
+    "C0": 84.04323473501,
+    "eta": 0.5,
+    "epsilon": 0.9801274652159843,
+    "N": 66,
+    "mu": 895.3884643394438,
+    "version": "lifted"
+  },
+  "m": 1091,
+  "D": 65,
+  "family": "Lakshadweep",
+  "legacy_trials": 28,
+  "coarse": 1254,
+  "fine": 1104,
+  "unique_settings": 1915,
+  "n_sizes": 19,
+  "inner_sizes": 19,
+  "possible_inner_sizes": 19,
+  "max_inner": 84,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 85.74709214881,
+  "eps_min": 0.8159791639308593,
+  "eps_max": 0.9999999240151972,
+  "refine_hits": 6,
+  "old_on_refine": 4,
+  "refine_draws": 448
+}

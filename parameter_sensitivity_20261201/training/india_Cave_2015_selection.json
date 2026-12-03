@@ -1,0 +1,40 @@
+{
+  "key": "india_Cave_2015",
+  "old": {
+    "n": 71,
+    "C0": 75.0,
+    "eta": 0.5,
+    "epsilon": 0.9487500223940186,
+    "N": 71,
+    "mu": 981.2692305,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 72,
+    "C0": 78.15242346879,
+    "eta": 0.5,
+    "epsilon": 0.9998951720257395,
+    "N": 72,
+    "mu": 941.6879096128104,
+    "version": "lifted"
+  },
+  "m": 1067,
+  "D": 70,
+  "family": "Lakshadweep",
+  "legacy_trials": 24,
+  "coarse": 738,
+  "fine": 1190,
+  "unique_settings": 1453,
+  "n_sizes": 12,
+  "inner_sizes": 12,
+  "possible_inner_sizes": 12,
+  "max_inner": 82,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 79.05129069147,
+  "eps_min": 0.8850857046413046,
+  "eps_max": 0.9999999497840227,
+  "refine_hits": 48,
+  "old_on_refine": 24,
+  "refine_draws": 448
+}

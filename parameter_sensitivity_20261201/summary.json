@@ -1,0 +1,45 @@
+{
+  "groups": 161,
+  "legacy_unique": 4238,
+  "wide_unique": 450717,
+  "old_range": [
+    3,
+    33
+  ],
+  "old_median": 30.0,
+  "new_range": [
+    90,
+    6256
+  ],
+  "new_median": 2621.0,
+  "all_integer_inner_sizes_actually_tried": 109,
+  "actual_N_above_n_settings": 42732,
+  "validation_permutations": 483000,
+  "paired_better": 31,
+  "paired_equal": 123,
+  "paired_worse": 7,
+  "significant_improved": 14,
+  "significant_declined": 0,
+  "fresh_all_zero_groups": 85,
+  "deterministic_all_parameters_zero": 11,
+  "uniform_95_excluded": 160,
+  "largest_upper_excluding_raja21": 0.9477053584333184,
+  "highest_empirical_outside_raja21": 0.897,
+  "uniform_family_coverage": 0.996,
+  "mean_cells": 6120,
+  "plans_and_draws_sha256": {
+    "protocol.json": "b1980b86234dec25b2ebb71448bb2d1fa940ebfcbd1faac4efaba7b067194924",
+    "locked.json": "3047c6ac6f31423dade3e694ee89035636d5aaa4b38f35e29502d1065054188f",
+    "paired_seeds.json": "722a57c7acd4979e4326d85f2f83e982907afcd6e15048df065b6045884ffd01",
+    "structural_seeds.json": "717292158cae0c939b17729973c2a1ad266771cf4b3defb9afc73f02a5b74bac",
+    "paired_draws.npz": "14be293893c319c03fcc44e5a191f92850f43b76f38a3c2ed2a24fe4c2ce17b1"
+  },
+  "code_sha256": {
+    "shared_data.py": "0581225d93e9854f669b8cff711dd57340475462ed7e741a83fec368e3225230",
+    "broaden.py": "5165fb803286a1fe0761f2045b857c50165bcfb2de75eaac5e5a062dd2719876",
+    "confirm.py": "92c309d8697b882280c2c9dcf2102b3c7b4fd8a6de5d41f148ec355b6ae65b9b",
+    "structural.py": "dd66af7dfa2aab614032909aee82d52cac5bb75f4630030807bcc2b3f59f2ca8",
+    "audit.py": "1f932da59a856a4d712ec9c6d972c6fbb77d700781e203d62fd55b19588db314",
+    "summarize.py": "09e5360b925abfdeae8565b8b2fb2e216c216da6b9073008d69c1bb760a2bd18"
+  }
+}

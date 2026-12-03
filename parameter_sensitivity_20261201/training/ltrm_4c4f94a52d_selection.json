@@ -1,0 +1,40 @@
+{
+  "key": "ltrm_4c4f94a52d",
+  "old": {
+    "n": 41,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.0038508074749608345,
+    "N": 41,
+    "mu": 155872.85267589285,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 41,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.0038508074749608345,
+    "N": 41,
+    "mu": 155872.85267589285,
+    "version": "lifted"
+  },
+  "m": 158118,
+  "D": 40,
+  "family": "ltrm",
+  "legacy_trials": 24,
+  "coarse": 4678,
+  "fine": 677,
+  "unique_settings": 4917,
+  "n_sizes": 65,
+  "inner_sizes": 65,
+  "possible_inner_sizes": 25106,
+  "max_inner": 25146,
+  "lifted_settings": 648,
+  "Cmin": 70.0,
+  "Cmax": 16183.01503224864,
+  "eps_min": 0.0038507955414948023,
+  "eps_max": 0.9999999998784727,
+  "refine_hits": 397,
+  "old_on_refine": 397,
+  "refine_draws": 448
+}

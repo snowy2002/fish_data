@@ -1,0 +1,40 @@
+{
+  "key": "epa_nrsa_db22d14f56",
+  "old": {
+    "n": 135,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.032229278095442855,
+    "N": 135,
+    "mu": 48947.62956339286,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 148,
+    "C0": 88.99910378023,
+    "eta": 0.5,
+    "epsilon": 0.044234060490222896,
+    "N": 148,
+    "mu": 38498.52328736163,
+    "version": "lifted"
+  },
+  "m": 49653,
+  "D": 134,
+  "family": "epa_nrsa",
+  "legacy_trials": 24,
+  "coarse": 4953,
+  "fine": 1617,
+  "unique_settings": 6119,
+  "n_sizes": 69,
+  "inner_sizes": 69,
+  "possible_inner_sizes": 6854,
+  "max_inner": 6988,
+  "lifted_settings": 667,
+  "Cmin": 70.0,
+  "Cmax": 2168.70448204364,
+  "eps_min": 0.03222896004115717,
+  "eps_max": 0.999999999614561,
+  "refine_hits": 7,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

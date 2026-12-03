@@ -1,0 +1,40 @@
+{
+  "key": "sbc_all_sites_2002",
+  "old": {
+    "n": 24,
+    "C0": 75.701286237,
+    "eta": 0.5,
+    "epsilon": 0.6963186486029717,
+    "N": 24,
+    "mu": 569.2693067669045,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 24,
+    "C0": 75.701286237,
+    "eta": 0.5,
+    "epsilon": 0.6963186486029717,
+    "N": 24,
+    "mu": 569.2693067669045,
+    "version": "lifted"
+  },
+  "m": 625,
+  "D": 23,
+  "family": "SBC LTER",
+  "legacy_trials": 33,
+  "coarse": 1393,
+  "fine": 1105,
+  "unique_settings": 1895,
+  "n_sizes": 19,
+  "inner_sizes": 19,
+  "possible_inner_sizes": 19,
+  "max_inner": 42,
+  "lifted_settings": 84,
+  "Cmin": 70.0,
+  "Cmax": 108.71618518518,
+  "eps_min": 0.643362203826882,
+  "eps_max": 0.9999999289321246,
+  "refine_hits": 212,
+  "old_on_refine": 212,
+  "refine_draws": 448
+}

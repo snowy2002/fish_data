@@ -1,0 +1,192 @@
+[
+  {
+    "label": "workbook_2013",
+    "scope": "workbook_2013",
+    "phase": "single",
+    "design": {
+      "n": 604,
+      "C0": 70.5,
+      "eta": 0.1,
+      "epsilon": 0.010972445445937706,
+      "N": 604,
+      "mu": 513074.77071131207,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 78,
+      "repeats": 512,
+      "rate": 0.15234375
+    },
+    "trials": 6000,
+    "hits": 704,
+    "rate": 0.11733333333333333,
+    "lower": 0.10484400088137064,
+    "one_sided_alpha": 0.001,
+    "order_limit": 1,
+    "orders_computed": 6000,
+    "output_counts": {
+      "603": 5296,
+      "604": 704
+    },
+    "sufficient_independent_orders": {
+      "0.95": 28,
+      "0.99": 42
+    }
+  },
+  {
+    "label": "workbook_2013",
+    "scope": "workbook_2013",
+    "phase": "batch",
+    "design": {
+      "n": 604,
+      "C0": 70.5,
+      "eta": 0.1,
+      "epsilon": 0.010972445445937706,
+      "N": 604,
+      "mu": 513074.77071131207,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 78,
+      "repeats": 512,
+      "rate": 0.15234375
+    },
+    "trials": 1200,
+    "hits": 1200,
+    "rate": 1.0,
+    "lower": 0.9942600739529567,
+    "one_sided_alpha": 0.001,
+    "order_limit": 64,
+    "orders_computed": 10145,
+    "output_counts": {
+      "604": 1200
+    },
+    "sufficient_independent_orders": {}
+  },
+  {
+    "label": "raja3_fish",
+    "scope": "raja3_fish",
+    "phase": "single",
+    "design": {
+      "n": 99,
+      "C0": 72.30600965,
+      "eta": 0.1,
+      "epsilon": 0.5269499898988109,
+      "N": 99,
+      "mu": 2317.101107964406,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 474,
+      "repeats": 512,
+      "rate": 0.92578125
+    },
+    "trials": 6000,
+    "hits": 5529,
+    "rate": 0.9215,
+    "lower": 0.9102103839040466,
+    "one_sided_alpha": 0.001,
+    "order_limit": 1,
+    "orders_computed": 6000,
+    "output_counts": {
+      "98": 471,
+      "99": 5529
+    },
+    "sufficient_independent_orders": {
+      "0.95": 2,
+      "0.99": 2
+    }
+  },
+  {
+    "label": "raja3_fish",
+    "scope": "raja3_fish",
+    "phase": "batch",
+    "design": {
+      "n": 99,
+      "C0": 72.30600965,
+      "eta": 0.1,
+      "epsilon": 0.5269499898988109,
+      "N": 99,
+      "mu": 2317.101107964406,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 474,
+      "repeats": 512,
+      "rate": 0.92578125
+    },
+    "trials": 1200,
+    "hits": 1200,
+    "rate": 1.0,
+    "lower": 0.9942600739529567,
+    "one_sided_alpha": 0.001,
+    "order_limit": 7,
+    "orders_computed": 1294,
+    "output_counts": {
+      "99": 1200
+    },
+    "sufficient_independent_orders": {}
+  },
+  {
+    "label": "region_year_f21c9ad99f78",
+    "scope": "region_year_f21c9ad99f78",
+    "phase": "single",
+    "design": {
+      "n": 189,
+      "C0": 70.0,
+      "eta": 0.1,
+      "epsilon": 0.026973804787554186,
+      "N": 189,
+      "mu": 77464.37412675,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 499,
+      "repeats": 512,
+      "rate": 0.974609375
+    },
+    "trials": 6000,
+    "hits": 5839,
+    "rate": 0.9731666666666666,
+    "lower": 0.9660902140236465,
+    "one_sided_alpha": 0.001,
+    "order_limit": 1,
+    "orders_computed": 6000,
+    "output_counts": {
+      "188": 161,
+      "189": 5839
+    },
+    "sufficient_independent_orders": {
+      "0.95": 1,
+      "0.99": 2
+    }
+  },
+  {
+    "label": "eq9_candidate",
+    "scope": "region_year_f21c9ad99f78",
+    "phase": "single",
+    "design": {
+      "n": 189,
+      "C0": 69.538802661,
+      "eta": 0.1,
+      "epsilon": 0.02679608697340097,
+      "N": 189,
+      "mu": 77978.13567925648,
+      "version": "eq9",
+      "within_certified_cap": true,
+      "hits": 506,
+      "repeats": 512,
+      "rate": 0.98828125
+    },
+    "trials": 6000,
+    "hits": 5916,
+    "rate": 0.986,
+    "lower": 0.980659102804734,
+    "one_sided_alpha": 0.001,
+    "order_limit": 1,
+    "orders_computed": 6000,
+    "output_counts": {
+      "188": 84,
+      "189": 5916
+    },
+    "sufficient_independent_orders": {
+      "0.95": 1,
+      "0.99": 2
+    }
+  }
+]

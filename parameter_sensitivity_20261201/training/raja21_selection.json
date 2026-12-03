@@ -1,0 +1,40 @@
+{
+  "key": "raja21",
+  "old": {
+    "n": 155,
+    "C0": 70.15759787,
+    "eta": 0.5,
+    "epsilon": 0.09118410583986958,
+    "N": 155,
+    "mu": 19409.662945355627,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 155,
+    "C0": 70.15759787,
+    "eta": 0.5,
+    "epsilon": 0.09118410583986958,
+    "N": 155,
+    "mu": 19409.662945355627,
+    "version": "lifted"
+  },
+  "m": 19734,
+  "D": 154,
+  "family": "RLS",
+  "legacy_trials": 33,
+  "coarse": 5493,
+  "fine": 798,
+  "unique_settings": 5774,
+  "n_sizes": 65,
+  "inner_sizes": 65,
+  "possible_inner_sizes": 2332,
+  "max_inner": 2486,
+  "lifted_settings": 621,
+  "Cmin": 70.0,
+  "Cmax": 760.93989649612,
+  "eps_min": 0.0909770162299048,
+  "eps_max": 0.9999999998332177,
+  "refine_hits": 447,
+  "old_on_refine": 447,
+  "refine_draws": 448
+}

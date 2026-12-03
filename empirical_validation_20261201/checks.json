@@ -1,0 +1,80 @@
+{
+  "interval_family_size": 195,
+  "each_tail": 2.5641025641025643e-05,
+  "field": {
+    "training_fish": 98,
+    "comparison_ids": [
+      "912344512"
+    ],
+    "additional_documented_same_genus_fish": 42,
+    "documented_union_at_least": 140
+  },
+  "rb_mean_checks": {
+    "excel_8k": {
+      "last_exact_r": 63,
+      "tail_score_error_bound": 8.394502661065616e-11,
+      "paper_uniform_lower_bound": 0.663666923590779,
+      "max_reference_pmf_difference": 4.440892098500626e-16
+    },
+    "excel_16k": {
+      "last_exact_r": 61,
+      "tail_score_error_bound": 7.664605524776473e-11,
+      "paper_uniform_lower_bound": 0.6855405133576462,
+      "max_reference_pmf_difference": 2.220446049250313e-16
+    },
+    "excel_32k": {
+      "last_exact_r": 57,
+      "tail_score_error_bound": 1.3135697910845513e-10,
+      "paper_uniform_lower_bound": 0.6945275639656442,
+      "max_reference_pmf_difference": 2.7755575615628914e-16
+    },
+    "excel_5pct": {
+      "last_exact_r": 58,
+      "tail_score_error_bound": 8.199666427899516e-11,
+      "paper_uniform_lower_bound": 0.6959998848069653,
+      "max_reference_pmf_difference": 2.3266610860162018e-11
+    },
+    "excel_full": {
+      "last_exact_r": 63,
+      "tail_score_error_bound": 9.889240029352418e-11,
+      "paper_uniform_lower_bound": 0.696,
+      "max_reference_pmf_difference": 6.667755236833273e-11
+    },
+    "raja_full": {
+      "last_exact_r": 56,
+      "tail_score_error_bound": 1.602596058550733e-10,
+      "paper_uniform_lower_bound": 0.6904923092823172,
+      "max_reference_pmf_difference": 2.220446049250313e-16
+    },
+    "fish_8k": {
+      "last_exact_r": 63,
+      "tail_score_error_bound": 8.338817734624053e-11,
+      "paper_uniform_lower_bound": 0.663666923590779,
+      "max_reference_pmf_difference": 4.440892098500626e-16
+    },
+    "fish_16k": {
+      "last_exact_r": 61,
+      "tail_score_error_bound": 7.613762370383262e-11,
+      "paper_uniform_lower_bound": 0.6855405133576462,
+      "max_reference_pmf_difference": 2.220446049250313e-16
+    },
+    "fish_32k": {
+      "last_exact_r": 57,
+      "tail_score_error_bound": 1.3048562269645875e-10,
+      "paper_uniform_lower_bound": 0.6945275639656442,
+      "max_reference_pmf_difference": 2.7755575615628914e-16
+    },
+    "fish_5pct": {
+      "last_exact_r": 58,
+      "tail_score_error_bound": 8.145273947449105e-11,
+      "paper_uniform_lower_bound": 0.6959998848069653,
+      "max_reference_pmf_difference": 2.3266610860162018e-11
+    },
+    "fish_full": {
+      "last_exact_r": 63,
+      "tail_score_error_bound": 9.825113741455215e-11,
+      "paper_uniform_lower_bound": 0.696,
+      "max_reference_pmf_difference": 1.173895425310434e-10
+    }
+  }
+}

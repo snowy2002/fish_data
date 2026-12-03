@@ -1,0 +1,40 @@
+{
+  "key": "india_Cave_2026",
+  "old": {
+    "n": 91,
+    "C0": 73.29411258,
+    "eta": 0.5,
+    "epsilon": 0.8180430785855769,
+    "N": 91,
+    "mu": 1392.9465855946378,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 91,
+    "C0": 73.29411258,
+    "eta": 0.5,
+    "epsilon": 0.8180430785855769,
+    "N": 91,
+    "mu": 1392.9465855946378,
+    "version": "lifted"
+  },
+  "m": 1480,
+  "D": 90,
+  "family": "Lakshadweep",
+  "legacy_trials": 31,
+  "coarse": 2184,
+  "fine": 755,
+  "unique_settings": 2484,
+  "n_sizes": 32,
+  "inner_sizes": 32,
+  "possible_inner_sizes": 32,
+  "max_inner": 122,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 89.59668994731,
+  "eps_min": 0.7810137644207092,
+  "eps_max": 0.9999999418493937,
+  "refine_hits": 119,
+  "old_on_refine": 119,
+  "refine_draws": 448
+}

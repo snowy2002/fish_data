@@ -1,0 +1,40 @@
+{
+  "key": "india_Black_Tangs_2025",
+  "old": {
+    "n": 95,
+    "C0": 72.146164953,
+    "eta": 0.5,
+    "epsilon": 0.45361966821626587,
+    "N": 95,
+    "mu": 2602.1004894688267,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 95,
+    "C0": 72.146164953,
+    "eta": 0.5,
+    "epsilon": 0.45361966821626587,
+    "N": 95,
+    "mu": 2602.1004894688267,
+    "version": "lifted"
+  },
+  "m": 2721,
+  "D": 94,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 4432,
+  "fine": 960,
+  "unique_settings": 4875,
+  "n_sizes": 54,
+  "inner_sizes": 54,
+  "possible_inner_sizes": 160,
+  "max_inner": 254,
+  "lifted_settings": 461,
+  "Cmin": 70.0,
+  "Cmax": 157.16500841343,
+  "eps_min": 0.44004507516124497,
+  "eps_max": 0.999999995454003,
+  "refine_hits": 76,
+  "old_on_refine": 76,
+  "refine_draws": 448
+}

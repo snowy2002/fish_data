@@ -1,0 +1,40 @@
+{
+  "key": "india_Cave_2022",
+  "old": {
+    "n": 74,
+    "C0": 74.117774788,
+    "eta": 0.5,
+    "epsilon": 0.9834130557060948,
+    "N": 74,
+    "mu": 978.9837642865635,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 74,
+    "C0": 74.117774788,
+    "eta": 0.5,
+    "epsilon": 0.9834130557060948,
+    "N": 74,
+    "mu": 978.9837642865635,
+    "version": "lifted"
+  },
+  "m": 1052,
+  "D": 73,
+  "family": "Lakshadweep",
+  "legacy_trials": 18,
+  "coarse": 449,
+  "fine": 813,
+  "unique_settings": 908,
+  "n_sizes": 8,
+  "inner_sizes": 8,
+  "possible_inner_sizes": 8,
+  "max_inner": 81,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 75.36784390054,
+  "eps_min": 0.9283366254389787,
+  "eps_max": 0.9999999912589442,
+  "refine_hits": 44,
+  "old_on_refine": 44,
+  "refine_draws": 448
+}

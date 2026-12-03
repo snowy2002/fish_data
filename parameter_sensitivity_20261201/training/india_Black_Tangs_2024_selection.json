@@ -1,0 +1,40 @@
+{
+  "key": "india_Black_Tangs_2024",
+  "old": {
+    "n": 96,
+    "C0": 73.15393747,
+    "eta": 0.5,
+    "epsilon": 0.7995581514204209,
+    "N": 96,
+    "mu": 1489.002627263503,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 96,
+    "C0": 73.15393747,
+    "eta": 0.5,
+    "epsilon": 0.7995581514204209,
+    "N": 96,
+    "mu": 1489.002627263503,
+    "version": "lifted"
+  },
+  "m": 1579,
+  "D": 95,
+  "family": "Lakshadweep",
+  "legacy_trials": 32,
+  "coarse": 2569,
+  "fine": 932,
+  "unique_settings": 3021,
+  "n_sizes": 37,
+  "inner_sizes": 37,
+  "possible_inner_sizes": 37,
+  "max_inner": 132,
+  "lifted_settings": 12,
+  "Cmin": 70.0,
+  "Cmax": 91.49274520121,
+  "eps_min": 0.7648445121544537,
+  "eps_max": 0.9999999473091583,
+  "refine_hits": 56,
+  "old_on_refine": 56,
+  "refine_draws": 448
+}

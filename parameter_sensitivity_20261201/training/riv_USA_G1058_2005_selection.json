@@ -1,0 +1,40 @@
+{
+  "key": "riv_USA_G1058_2005",
+  "old": {
+    "n": 28,
+    "C0": 85.0,
+    "eta": 0.5,
+    "epsilon": 0.13596680604788236,
+    "N": 28,
+    "mu": 3280.233578088235,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 28,
+    "C0": 92.30248240323,
+    "eta": 0.5,
+    "epsilon": 0.1476479261489182,
+    "N": 28,
+    "mu": 3020.718911106372,
+    "version": "lifted"
+  },
+  "m": 4041,
+  "D": 27,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 4874,
+  "fine": 1172,
+  "unique_settings": 5529,
+  "n_sizes": 58,
+  "inner_sizes": 58,
+  "possible_inner_sizes": 377,
+  "max_inner": 404,
+  "lifted_settings": 1141,
+  "Cmin": 70.0,
+  "Cmax": 587.58349682242,
+  "eps_min": 0.11195888920112025,
+  "eps_max": 0.9999999955049688,
+  "refine_hits": 78,
+  "old_on_refine": 62,
+  "refine_draws": 448
+}

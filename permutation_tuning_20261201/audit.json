@@ -1,0 +1,34 @@
+{
+  "site_source": {
+    "observations": 19734,
+    "D": 154,
+    "F1": 52,
+    "F2": 16,
+    "dates": [
+      "2014-08-29"
+    ],
+    "survey_ids": [
+      "912344492",
+      "912344493",
+      "912344494"
+    ],
+    "species_by_source_class": {
+      "Actinopterygii": 154
+    }
+  },
+  "full_original_replays": 12000,
+  "replays_by_design": {
+    "additional_site": {
+      "orders": 6000,
+      "smallest_quantile_margin": 1.7911264406055005e-05
+    },
+    "larger_RAJA21_gain": {
+      "orders": 6000,
+      "smallest_quantile_margin": 0.00012264631593176048
+    }
+  },
+  "reference_polynomial_checks": {
+    "workbook_2013": 1459,
+    "raja3_fish": 984
+  }
+}

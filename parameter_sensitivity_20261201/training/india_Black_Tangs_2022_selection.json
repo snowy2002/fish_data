@@ -1,0 +1,40 @@
+{
+  "key": "india_Black_Tangs_2022",
+  "old": {
+    "n": 83,
+    "C0": 73.737953313,
+    "eta": 0.5,
+    "epsilon": 0.9246328598759114,
+    "N": 83,
+    "mu": 1143.117772128881,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 83,
+    "C0": 79.65058905898,
+    "eta": 0.5,
+    "epsilon": 0.998774018581576,
+    "N": 83,
+    "mu": 1058.261663954346,
+    "version": "lifted"
+  },
+  "m": 1222,
+  "D": 82,
+  "family": "Lakshadweep",
+  "legacy_trials": 24,
+  "coarse": 935,
+  "fine": 1049,
+  "unique_settings": 1562,
+  "n_sizes": 15,
+  "inner_sizes": 15,
+  "possible_inner_sizes": 15,
+  "max_inner": 97,
+  "lifted_settings": 0,
+  "Cmin": 70.0,
+  "Cmax": 79.74826129534,
+  "eps_min": 0.8774024848713694,
+  "eps_max": 0.9999999672697301,
+  "refine_hits": 7,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

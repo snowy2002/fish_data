@@ -1,0 +1,40 @@
+{
+  "key": "epa_nrsa_568e668700",
+  "old": {
+    "n": 322,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.03624374318353943,
+    "N": 322,
+    "mu": 90496.30774089285,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 322,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.03624374318353943,
+    "N": 322,
+    "mu": 90496.30774089285,
+    "version": "lifted"
+  },
+  "m": 91800,
+  "D": 321,
+  "family": "epa_nrsa",
+  "legacy_trials": 24,
+  "coarse": 4952,
+  "fine": 678,
+  "unique_settings": 5186,
+  "n_sizes": 68,
+  "inner_sizes": 68,
+  "possible_inner_sizes": 13492,
+  "max_inner": 13813,
+  "lifted_settings": 627,
+  "Cmin": 70.0,
+  "Cmax": 1739.88373139359,
+  "eps_min": 0.036243549725629896,
+  "eps_max": 0.9999999994524101,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

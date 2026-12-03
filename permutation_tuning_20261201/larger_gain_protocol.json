@@ -1,0 +1,6 @@
+{
+  "design_sha256": "ede07be85890e64d8e1b0600b5750c01c639a68b090ca4cabbcb16085e358c3a",
+  "entropy": "421c0ceddee30ece4d2e1783a03c537e3e4153053842a67658dfc0226767c8f5",
+  "generator": "PCG64 with SHA-256 domain-separated 128-bit seeds",
+  "numpy": "2.5.4"
+}

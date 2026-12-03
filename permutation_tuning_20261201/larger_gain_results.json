@@ -1,0 +1,37 @@
+[
+  {
+    "label": "larger_RAJA21_gain",
+    "scope": "site_year_b3ff8d38fb90cb7f",
+    "phase": "single",
+    "design": {
+      "n": 156,
+      "C0": 70.15,
+      "eta": 0.5,
+      "epsilon": 0.09166490983340009,
+      "N": 156,
+      "mu": 19411.76518478261,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 1008,
+      "repeats": 1024,
+      "rate": 0.984375
+    },
+    "gain_needed": 2,
+    "trials": 6000,
+    "hits": 5944,
+    "rate": 0.9906666666666667,
+    "lower": 0.9861642862358491,
+    "one_sided_alpha": 0.001,
+    "order_limit": 1,
+    "orders_computed": 6000,
+    "output_counts": {
+      "154": 18,
+      "155": 38,
+      "156": 5944
+    },
+    "sufficient_independent_orders": {
+      "0.95": 1,
+      "0.99": 2
+    }
+  }
+]

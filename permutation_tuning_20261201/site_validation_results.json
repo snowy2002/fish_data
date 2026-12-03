@@ -1,0 +1,35 @@
+[
+  {
+    "label": "additional_site",
+    "scope": "site_year_b3ff8d38fb90cb7f",
+    "phase": "single",
+    "design": {
+      "n": 155,
+      "C0": 70.056454247,
+      "eta": 0.1,
+      "epsilon": 0.09105080346651188,
+      "N": 155,
+      "mu": 19438.079543981694,
+      "version": "lifted",
+      "within_certified_cap": true,
+      "hits": 767,
+      "repeats": 768,
+      "rate": 0.9986979166666666
+    },
+    "trials": 6000,
+    "hits": 5969,
+    "rate": 0.9948333333333333,
+    "lower": 0.9912891721743629,
+    "one_sided_alpha": 0.001,
+    "order_limit": 1,
+    "orders_computed": 6000,
+    "output_counts": {
+      "154": 31,
+      "155": 5969
+    },
+    "sufficient_independent_orders": {
+      "0.95": 1,
+      "0.99": 1
+    }
+  }
+]

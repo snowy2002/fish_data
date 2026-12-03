@@ -1,0 +1,40 @@
+{
+  "key": "riv_FRA_G7465_2005",
+  "old": {
+    "n": 16,
+    "C0": 70.432846911,
+    "eta": 0.5,
+    "epsilon": 0.02315882684258074,
+    "N": 16,
+    "mu": 12637.249197270346,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 16,
+    "C0": 70.432846911,
+    "eta": 0.5,
+    "epsilon": 0.02315882684258074,
+    "N": 16,
+    "mu": 12637.249197270346,
+    "version": "lifted"
+  },
+  "m": 12899,
+  "D": 15,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 4908,
+  "fine": 897,
+  "unique_settings": 5288,
+  "n_sizes": 58,
+  "inner_sizes": 58,
+  "possible_inner_sizes": 1521,
+  "max_inner": 1536,
+  "lifted_settings": 647,
+  "Cmin": 70.0,
+  "Cmax": 2939.81905373252,
+  "eps_min": 0.02301562792184093,
+  "eps_max": 0.9999999983123405,
+  "refine_hits": 370,
+  "old_on_refine": 370,
+  "refine_draws": 448
+}

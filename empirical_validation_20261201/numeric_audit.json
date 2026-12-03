@@ -1,0 +1,32 @@
+{
+  "rates_rechecked": 74,
+  "field_rows_rechecked": 583,
+  "family": 195,
+  "independent_formula_outputs": {
+    "raja_full": {
+      "observed": 98,
+      "independent_estimate": 103,
+      "maximum_difference_in_scale_score": 2.5579538487363607e-13
+    },
+    "fish_8k": {
+      "observed": 316,
+      "independent_estimate": 318,
+      "maximum_difference_in_scale_score": 1.4210854715202004e-12
+    },
+    "fish_16k": {
+      "observed": 369,
+      "independent_estimate": 371,
+      "maximum_difference_in_scale_score": 3.694822225952521e-12
+    },
+    "fish_32k": {
+      "observed": 421,
+      "independent_estimate": 422,
+      "maximum_difference_in_scale_score": 2.1032064978498966e-12
+    },
+    "fish_5pct": {
+      "observed": 508,
+      "independent_estimate": 508,
+      "maximum_difference_in_scale_score": 2.3874235921539366e-12
+    }
+  }
+}

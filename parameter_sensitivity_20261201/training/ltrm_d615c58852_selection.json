@@ -1,0 +1,40 @@
+{
+  "key": "ltrm_d615c58852",
+  "old": {
+    "n": 35,
+    "C0": 71.388829806,
+    "eta": 0.5,
+    "epsilon": 0.11718836419710416,
+    "N": 35,
+    "mu": 4524.291419472942,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 35,
+    "C0": 71.388829806,
+    "eta": 0.5,
+    "epsilon": 0.11718836419710416,
+    "N": 35,
+    "mu": 4524.291419472942,
+    "version": "lifted"
+  },
+  "m": 4681,
+  "D": 34,
+  "family": "ltrm",
+  "legacy_trials": 33,
+  "coarse": 4875,
+  "fine": 951,
+  "unique_settings": 5309,
+  "n_sizes": 58,
+  "inner_sizes": 58,
+  "possible_inner_sizes": 445,
+  "max_inner": 479,
+  "lifted_settings": 599,
+  "Cmin": 70.0,
+  "Cmax": 571.41285459852,
+  "eps_min": 0.11489633817222844,
+  "eps_max": 0.9999999878672982,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

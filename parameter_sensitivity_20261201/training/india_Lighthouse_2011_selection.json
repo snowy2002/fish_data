@@ -1,0 +1,40 @@
+{
+  "key": "india_Lighthouse_2011",
+  "old": {
+    "n": 92,
+    "C0": 75.0,
+    "eta": 0.5,
+    "epsilon": 0.5154032209589804,
+    "N": 92,
+    "mu": 2230.742849833333,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 148,
+    "C0": 78.42767152559,
+    "eta": 0.5,
+    "epsilon": 0.798287680366821,
+    "N": 148,
+    "mu": 2133.2485139879514,
+    "version": "lifted"
+  },
+  "m": 2425,
+  "D": 91,
+  "family": "Lakshadweep",
+  "legacy_trials": 33,
+  "coarse": 4342,
+  "fine": 1905,
+  "unique_settings": 5300,
+  "n_sizes": 56,
+  "inner_sizes": 56,
+  "possible_inner_sizes": 130,
+  "max_inner": 221,
+  "lifted_settings": 485,
+  "Cmin": 70.0,
+  "Cmax": 145.51681830725,
+  "eps_min": 0.48094416563468756,
+  "eps_max": 0.9999999706458033,
+  "refine_hits": 40,
+  "old_on_refine": 24,
+  "refine_draws": 448
+}

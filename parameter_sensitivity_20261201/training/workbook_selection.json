@@ -1,0 +1,40 @@
+{
+  "key": "workbook",
+  "old": {
+    "n": 604,
+    "C0": 70.15,
+    "eta": 0.5,
+    "epsilon": 0.010917980643978266,
+    "N": 604,
+    "mu": 515634.26561136846,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 604,
+    "C0": 70.49993275224,
+    "eta": 0.5,
+    "epsilon": 0.010972443352683188,
+    "N": 604,
+    "mu": 513074.8685925266,
+    "version": "lifted"
+  },
+  "m": 524181,
+  "D": 603,
+  "family": "RLS",
+  "legacy_trials": 24,
+  "coarse": 4970,
+  "fine": 1285,
+  "unique_settings": 5816,
+  "n_sizes": 69,
+  "inner_sizes": 69,
+  "possible_inner_sizes": 92567,
+  "max_inner": 93170,
+  "lifted_settings": 612,
+  "Cmin": 70.0,
+  "Cmax": 5935.77273690437,
+  "eps_min": 0.010894624813341369,
+  "eps_max": 0.9999999999158697,
+  "refine_hits": 61,
+  "old_on_refine": 49,
+  "refine_draws": 448
+}

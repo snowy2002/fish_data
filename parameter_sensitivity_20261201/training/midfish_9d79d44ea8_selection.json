@@ -1,0 +1,40 @@
+{
+  "key": "midfish_9d79d44ea8",
+  "old": {
+    "n": 81,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.0019249834789334401,
+    "N": 81,
+    "mu": 538269.1539805357,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 81,
+    "C0": 70.0,
+    "eta": 0.5,
+    "epsilon": 0.0019249834789334401,
+    "N": 81,
+    "mu": 538269.1539805357,
+    "version": "lifted"
+  },
+  "m": 546021,
+  "D": 80,
+  "family": "midfish",
+  "legacy_trials": 24,
+  "coarse": 4968,
+  "fine": 676,
+  "unique_settings": 5206,
+  "n_sizes": 69,
+  "inner_sizes": 69,
+  "possible_inner_sizes": 97319,
+  "max_inner": 97399,
+  "lifted_settings": 663,
+  "Cmin": 70.0,
+  "Cmax": 32228.08580397145,
+  "eps_min": 0.0019249817514505462,
+  "eps_max": 0.9999999999998828,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

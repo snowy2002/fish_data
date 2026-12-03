@@ -1,0 +1,147 @@
+{
+  "target": "strict gain on a single uniform full permutation of the fixed histogram",
+  "scopes": {
+    "workbook_2013": "RLS / Exmouth to Broome / 2013 (original workbook)",
+    "raja3_fish": "RLS / RAJA3 / 2014-08-25 / survey 912344510 / Actinopterygii",
+    "survey_1dd2f2e0164e": {
+      "key": "912344514",
+      "metadata": {
+        "program": "RLS",
+        "ecoregion": "Papua",
+        "survey_date": "2014-09-04",
+        "site_code": "RAJA30",
+        "country": "Indonesia"
+      }
+    },
+    "region_year_f21c9ad99f78": {
+      "key": [
+        "RLS",
+        "Manning-Hawkesbury",
+        "2015"
+      ],
+      "metadata": {
+        "program": "RLS",
+        "ecoregion": "Manning-Hawkesbury",
+        "year": "2015"
+      }
+    },
+    "region_year_3adc5d9bbf54": {
+      "key": [
+        "RLS",
+        "Tweed-Moreton",
+        "2018"
+      ],
+      "metadata": {
+        "program": "RLS",
+        "ecoregion": "Tweed-Moreton",
+        "year": "2018"
+      }
+    }
+  },
+  "bounds": {
+    "workbook_2013": 605,
+    "raja3_fish": 101,
+    "survey_1dd2f2e0164e": 124,
+    "region_year_f21c9ad99f78": 193,
+    "region_year_3adc5d9bbf54": 141
+  },
+  "coarse_designs": {
+    "workbook_2013": 462,
+    "raja3_fish": 403,
+    "survey_1dd2f2e0164e": 396,
+    "region_year_f21c9ad99f78": 567,
+    "region_year_3adc5d9bbf54": 555
+  },
+  "refined_designs": {
+    "workbook_2013": 918,
+    "raja3_fish": 1215,
+    "survey_1dd2f2e0164e": 396,
+    "region_year_f21c9ad99f78": 735,
+    "region_year_3adc5d9bbf54": 864
+  },
+  "confirmed": [
+    {
+      "label": "workbook_2013",
+      "scope": "workbook_2013",
+      "design": {
+        "n": 604,
+        "C0": 70.5,
+        "eta": 0.1,
+        "epsilon": 0.010972445445937706,
+        "N": 604,
+        "mu": 513074.77071131207,
+        "version": "lifted",
+        "within_certified_cap": true,
+        "hits": 78,
+        "repeats": 512,
+        "rate": 0.15234375
+      },
+      "batch_k": 64
+    },
+    {
+      "label": "raja3_fish",
+      "scope": "raja3_fish",
+      "design": {
+        "n": 99,
+        "C0": 72.30600965,
+        "eta": 0.1,
+        "epsilon": 0.5269499898988109,
+        "N": 99,
+        "mu": 2317.101107964406,
+        "version": "lifted",
+        "within_certified_cap": true,
+        "hits": 474,
+        "repeats": 512,
+        "rate": 0.92578125
+      },
+      "batch_k": 7
+    },
+    {
+      "label": "region_year_f21c9ad99f78",
+      "scope": "region_year_f21c9ad99f78",
+      "design": {
+        "n": 189,
+        "C0": 70.0,
+        "eta": 0.1,
+        "epsilon": 0.026973804787554186,
+        "N": 189,
+        "mu": 77464.37412675,
+        "version": "lifted",
+        "within_certified_cap": true,
+        "hits": 499,
+        "repeats": 512,
+        "rate": 0.974609375
+      }
+    },
+    {
+      "label": "eq9_candidate",
+      "scope": "region_year_f21c9ad99f78",
+      "design": {
+        "n": 189,
+        "C0": 69.538802661,
+        "eta": 0.1,
+        "epsilon": 0.02679608697340097,
+        "N": 189,
+        "mu": 77978.13567925648,
+        "version": "eq9",
+        "within_certified_cap": true,
+        "hits": 506,
+        "repeats": 512,
+        "rate": 0.98828125
+      }
+    }
+  ],
+  "additional_selection": "Three previously screened natural survey/region-year groups; winners fixed on training permutations.",
+  "single_repeats": 6000,
+  "batch_repeats": 1200,
+  "upper_trials": {
+    "workbook_2013": 96,
+    "raja3_fish": 4000
+  },
+  "per_endpoint_alpha": 0.001,
+  "maximum_endpoints": 10,
+  "training_seeds": "separate deterministic phases",
+  "single_event": "output>D",
+  "batch_event": "at least one output>D in k independently shuffled full copies",
+  "validation_uses": "fresh entropy after this configuration file is frozen"
+}

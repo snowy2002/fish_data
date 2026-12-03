@@ -1,0 +1,40 @@
+{
+  "key": "riv_ESP_G12792_2005",
+  "old": {
+    "n": 6,
+    "C0": 74.672063046,
+    "eta": 0.5,
+    "epsilon": 0.18628424284390566,
+    "N": 6,
+    "mu": 796.1331653027702,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 74.672063046,
+    "eta": 0.5,
+    "epsilon": 0.18628424284390566,
+    "N": 6,
+    "mu": 796.1331653027702,
+    "version": "lifted"
+  },
+  "m": 862,
+  "D": 5,
+  "family": "RivFishTIME",
+  "legacy_trials": 33,
+  "coarse": 4661,
+  "fine": 969,
+  "unique_settings": 5113,
+  "n_sizes": 58,
+  "inner_sizes": 58,
+  "possible_inner_sizes": 58,
+  "max_inner": 63,
+  "lifted_settings": 602,
+  "Cmin": 70.0,
+  "Cmax": 400.84922298332,
+  "eps_min": 0.1745276885479312,
+  "eps_max": 0.9999999472589471,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

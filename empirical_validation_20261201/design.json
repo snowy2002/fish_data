@@ -1,0 +1,101 @@
+{
+  "seed": "20261201-joint-holdout-confirmation-v1",
+  "trials": 10000,
+  "designs": [
+    [
+      "excel_8k",
+      "excel",
+      8192,
+      640,
+      70,
+      null
+    ],
+    [
+      "excel_16k",
+      "excel",
+      16384,
+      640,
+      70,
+      null
+    ],
+    [
+      "excel_32k",
+      "excel",
+      32768,
+      448,
+      70,
+      null
+    ],
+    [
+      "excel_5pct",
+      "excel",
+      120084,
+      640,
+      70,
+      0.05
+    ],
+    [
+      "excel_full",
+      "excel",
+      524181,
+      604,
+      72,
+      null
+    ],
+    [
+      "raja_full",
+      "raja",
+      2428,
+      103,
+      72,
+      null
+    ],
+    [
+      "fish_8k",
+      "fish",
+      8192,
+      640,
+      70,
+      null
+    ],
+    [
+      "fish_16k",
+      "fish",
+      16384,
+      640,
+      70,
+      null
+    ],
+    [
+      "fish_32k",
+      "fish",
+      32768,
+      448,
+      70,
+      null
+    ],
+    [
+      "fish_5pct",
+      "fish",
+      120084,
+      640,
+      70,
+      0.05
+    ],
+    [
+      "fish_full",
+      "fish",
+      524122,
+      604,
+      72,
+      null
+    ]
+  ],
+  "events": [
+    "paper interval",
+    "strictly greater than sample D",
+    "both"
+  ],
+  "intervals": "two-sided Clopper-Pearson, simultaneous 99% Bonferroni over all simulated rows and all three events",
+  "scope": "rates conditional on fixed archive; holdout without replacement; iid with replacement"
+}

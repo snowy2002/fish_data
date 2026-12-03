@@ -1,0 +1,40 @@
+{
+  "key": "sabor_S20_2017",
+  "old": {
+    "n": 6,
+    "C0": 78.133364822,
+    "eta": 0.5,
+    "epsilon": 0.4860284911025678,
+    "N": 6,
+    "mu": 305.1406792324257,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 6,
+    "C0": 78.133364822,
+    "eta": 0.5,
+    "epsilon": 0.4860284911025678,
+    "N": 6,
+    "mu": 305.1406792324257,
+    "version": "lifted"
+  },
+  "m": 346,
+  "D": 5,
+  "family": "Baixo Sabor",
+  "legacy_trials": 33,
+  "coarse": 1084,
+  "fine": 969,
+  "unique_settings": 1536,
+  "n_sizes": 14,
+  "inner_sizes": 14,
+  "possible_inner_sizes": 14,
+  "max_inner": 19,
+  "lifted_settings": 139,
+  "Cmin": 70.0,
+  "Cmax": 160.75839452046,
+  "eps_min": 0.4348059755153661,
+  "eps_max": 0.9999997451897632,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

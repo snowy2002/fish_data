@@ -1,0 +1,40 @@
+{
+  "key": "sabor_S22_2017",
+  "old": {
+    "n": 7,
+    "C0": 89.0,
+    "eta": 0.5,
+    "epsilon": 0.8793331973370895,
+    "N": 7,
+    "mu": 186.4720127808989,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 7,
+    "C0": 92.35856880631,
+    "eta": 0.5,
+    "epsilon": 0.9125163551677545,
+    "N": 7,
+    "mu": 179.69106009323684,
+    "version": "lifted"
+  },
+  "m": 241,
+  "D": 6,
+  "family": "Baixo Sabor",
+  "legacy_trials": 26,
+  "coarse": 365,
+  "fine": 742,
+  "unique_settings": 742,
+  "n_sizes": 5,
+  "inner_sizes": 5,
+  "possible_inner_sizes": 5,
+  "max_inner": 11,
+  "lifted_settings": 18,
+  "Cmin": 70.0,
+  "Cmax": 101.21280742729,
+  "eps_min": 0.6901759966036457,
+  "eps_max": 0.9999994029405628,
+  "refine_hits": 7,
+  "old_on_refine": 2,
+  "refine_draws": 448
+}

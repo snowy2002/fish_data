@@ -1,0 +1,40 @@
+{
+  "key": "sabor_all_sites_2019",
+  "old": {
+    "n": 12,
+    "C0": 72.053854864,
+    "eta": 0.5,
+    "epsilon": 0.08601551105925155,
+    "N": 12,
+    "mu": 2762.4975875780647,
+    "version": "lifted"
+  },
+  "new": {
+    "n": 12,
+    "C0": 72.053854864,
+    "eta": 0.5,
+    "epsilon": 0.08601551105925155,
+    "N": 12,
+    "mu": 2762.4975875780647,
+    "version": "lifted"
+  },
+  "m": 2885,
+  "D": 11,
+  "family": "Baixo Sabor",
+  "legacy_trials": 33,
+  "coarse": 4308,
+  "fine": 960,
+  "unique_settings": 4751,
+  "n_sizes": 51,
+  "inner_sizes": 51,
+  "possible_inner_sizes": 261,
+  "max_inner": 272,
+  "lifted_settings": 611,
+  "Cmin": 70.0,
+  "Cmax": 815.83622860937,
+  "eps_min": 0.08354926422477192,
+  "eps_max": 0.9999999906919351,
+  "refine_hits": 0,
+  "old_on_refine": 0,
+  "refine_draws": 448
+}

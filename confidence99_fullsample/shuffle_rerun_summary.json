@@ -1,0 +1,79 @@
+{
+  "repeats_per_scope": 1000,
+  "seed_phase": "post99-full-shuffles-20261201",
+  "numpy": "2.5.4",
+  "groups": {
+    "workbook_2013": {
+      "outputs": {
+        "603": 912,
+        "604": 88
+      },
+      "strict_gains": 88,
+      "median": 603.0,
+      "first_ten": [
+        603,
+        604,
+        603,
+        603,
+        603,
+        603,
+        603,
+        603,
+        603,
+        604
+      ],
+      "checked_trial": 2,
+      "checked_seed": 10015896773634134427,
+      "interval_certificate": {
+        "Q": 604,
+        "cap": 604,
+        "output": 604,
+        "C0": 72,
+        "N": 604,
+        "epsilon": "[0.011205910283199359557 +/- 6.20e-23]",
+        "prefix_segments": 16481,
+        "cdf_Q_minus_1_upper": "[5.99184132909953285898287e-27 +/- 4.03e-51]",
+        "cdf_Q_lower": "[1.00000000000000000000000 +/- 3e-29]",
+        "precision_bits": 384,
+        "two_quantile_candidates_coincide": true
+      }
+    },
+    "raja3_fish": {
+      "outputs": {
+        "98": 111,
+        "99": 81,
+        "100": 95,
+        "101": 713
+      },
+      "strict_gains": 889,
+      "median": 101.0,
+      "first_ten": [
+        101,
+        101,
+        101,
+        99,
+        98,
+        101,
+        101,
+        101,
+        101,
+        101
+      ],
+      "checked_trial": 1,
+      "checked_seed": 14183494097902118109,
+      "interval_certificate": {
+        "Q": 102,
+        "cap": 101,
+        "output": 101,
+        "C0": 72,
+        "N": 101,
+        "epsilon": "[0.53350138315323150980 +/- 4.72e-21]",
+        "prefix_segments": 789,
+        "cdf_Q_minus_1_upper": "[0.0177950044025112916744510 +/- 1.85e-26]",
+        "cdf_Q_lower": "[1.00000000000000000000000 +/- 3e-29]",
+        "precision_bits": 384,
+        "two_quantile_candidates_coincide": true
+      }
+    }
+  }
+}

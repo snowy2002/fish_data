@@ -1,0 +1,30 @@
+{
+  "workbook_2013": {
+    "first_N": 604,
+    "last_N": 94630,
+    "integer_sizes": 94027,
+    "intervals": 55,
+    "columns": 495,
+    "retained": 72,
+    "draws": 96,
+    "mean_cells": 1,
+    "feasible_mean_cells": 1,
+    "alpha": 0.001,
+    "worst_potential": 36,
+    "upper": 0.5374029363785235
+  },
+  "raja3_fish": {
+    "first_N": 99,
+    "last_N": 225,
+    "integer_sizes": 127,
+    "intervals": 127,
+    "columns": 984,
+    "retained": 86,
+    "draws": 4000,
+    "mean_cells": 607,
+    "feasible_mean_cells": 302,
+    "alpha": 0.001,
+    "worst_potential": 3724,
+    "upper": 0.9481726347114325
+  }
+}
